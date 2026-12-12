@@ -559,6 +559,7 @@ footer.footer a:hover { color: var(--fg); }
 .projektseite { padding-block: clamp(4.5rem, 10vh, 6.5rem) var(--block); max-width: calc(40rem + 2 * var(--rand)); }
 .projektseite .prose { max-width: none; }
 .projektseite .prose p { margin-bottom: 0; max-width: none; }
+.projektseite .prose p + p { margin-top: var(--sp-4); }
 .projektseite__unter { max-width: none; }
 .projektseite h1 { font-size: var(--fs-3xl); margin-bottom: var(--sp-4); }
 .projektseite__unter { font-size: var(--fs-lg); color: var(--mut-hell); max-width: 40rem; margin-bottom: var(--sp-6); }
@@ -945,4 +946,24 @@ footer.footer, .chart text, .stufe__text, .badge, .projektseite__meta, .projekts
 @media (hover: hover) {
   .station:not(.station--kompakt) { border-radius: var(--radius); transition: background-color .3s var(--ease), box-shadow .3s var(--ease); }
   .station:not(.station--kompakt):hover { background-color: var(--flaeche); box-shadow: 0 0 0 1rem var(--flaeche); }
+}
+
+/* Tabelle mit Text statt Zahlen (Rollen im KI-QA-Team) */
+.tbl--text { margin-bottom: var(--sp-7); max-width: none; }
+.tbl--text th, .tbl--text td { text-align: left; vertical-align: top; }
+.tbl--text td:first-child { white-space: nowrap; }
+.tbl--text th + th { padding-left: var(--sp-6); }
+
+/* Original und Uebersetzung untereinander (UFT-Migration) */
+.vergleich { margin: 0 0 var(--sp-7); }
+.vergleich__titel { margin: 0 0 var(--sp-3); font-family: var(--f-mono); font-size: var(--fs-xs); color: var(--mut); }
+.vergleich pre { margin: 0 0 var(--sp-5); padding: var(--sp-4) var(--sp-5); overflow-x: auto; border: 1px solid var(--hair); border-radius: var(--radius); background: var(--flaeche); color: var(--fg); }
+.vergleich pre code { font-size: .78rem; font-weight: 400; line-height: 1.6; white-space: pre; color: var(--mut-hell); }
+.vergleich figcaption { font-family: var(--f-mono); font-size: var(--fs-xs); color: var(--mut); max-width: 44rem; }
+
+/* Bei ungerader Zahl fuellt die letzte Karte die Zeile; das Bild wird dafuer ein
+   flacher Streifen, sonst waere es doppelt so hoch wie die anderen. */
+@media (min-width: 54rem) {
+  .projekte > .projekt:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .projekte > .projekt:last-child:nth-child(odd) .projekt__bild { aspect-ratio: 3 / 1; }
 }

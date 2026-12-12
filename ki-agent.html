@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="de" data-lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KI-Agent für die Testautomatisierung — Fouad Boudouhi</title>
+<meta name="description" content="Ein KI-Agent für die Testautomatisierung, konzipiert, gebaut und im Team eingeführt: prüft Merge Requests, repariert Pipelines, schreibt Tests und legt Testfälle in Xray an.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0e1117">
+<!-- Vorschau beim Teilen -->
+<link rel="canonical" href="https://fouad-boudouhi.de/ki-agent.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://fouad-boudouhi.de/ki-agent.html">
+<meta property="og:site_name" content="Fouad Boudouhi">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="KI-Agent für die Testautomatisierung — Fouad Boudouhi">
+<meta property="og:description" content="Für ein Team gebaut, jetzt auf dem Weg in weitere Abteilungen. Was nach außen geht, bestätigt jedes Mal ein Mensch.">
+<meta property="og:image" content="https://fouad-boudouhi.de/assets/og/ki-agent.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KI-Agent für die Testautomatisierung — Fouad Boudouhi">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0b0c'/%3E%3Ctext x='16' y='22' font-family='system-ui,sans-serif' font-weight='500' font-size='15' fill='%23f4f2ee' text-anchor='middle'%3EFB%3C/text%3E%3C/svg%3E">
+<script>(function(d){d.classList.add("js");try{if(localStorage.getItem("fb-theme")==="light"){d.setAttribute("data-theme","light");var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content","#f6f5f2")}var l=localStorage.getItem("fb-lang")||(navigator.language||"de").slice(0,2);l=l==="en"?"en":"de";d.setAttribute("lang",l);d.setAttribute("data-lang",l)}catch(e){}})(document.documentElement)</script>
+<link rel="preload" href="assets/fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/satoshi-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/styles.css?v=b797e041">
+</head>
+<body>
+
+<div id="schein"></div>
+
+<a class="skip-link" href="#main"><span lang="de">Zum Inhalt springen</span><span lang="en">Skip to content</span></a>
+
+<header class="topbar" id="kopf">
+  <div class="wrap topbar__inner">
+    <a class="topbar__name" href="index.html">Fouad Boudouhi</a>
+    <nav class="topbar__nav" aria-label="Hauptnavigation">
+      <a href="index.html#projekte"><span lang="de">Alle Projekte</span><span lang="en">All projects</span></a>
+      <span class="langswitch" role="group" aria-label="Sprache / Language">
+        <button type="button" data-set-lang="de" aria-pressed="true">DE</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </span>
+      <button type="button" class="themeswitch" data-toggle-theme aria-pressed="false" aria-label="Hell / Dunkel umschalten · Light / dark" title="Hell / Dunkel">
+        <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6.4" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 1.6a6.4 6.4 0 0 1 0 12.8z" fill="currentColor"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap projektseite">
+
+  <a class="back" href="index.html#projekte">&larr; <span lang="de">zurück zur Startseite</span><span lang="en">back to the home page</span></a>
+
+  <h1><span lang="de">KI-Agent für die Testautomatisierung</span><span lang="en">AI agent for test automation</span></h1>
+  <p class="projektseite__unter">
+    <span lang="de">Für ein Team gebaut, jetzt auf dem Weg in weitere Abteilungen.</span>
+    <span lang="en">Built for one team, now on its way to further departments.</span>
+  </p>
+
+  <p class="projektseite__meta">
+    <span><span lang="de">Kundenprojekt</span><span lang="en">Client project</span></span>
+    <span>Python</span>
+    <span>GitLab</span>
+    <span>Jira &amp; Xray</span>
+  </p>
+
+  <dl class="kennzahlen">
+    <div>
+      <dt><span lang="de">Meine Rolle</span><span lang="en">My role</span></dt>
+      <dd><span lang="de">Konzeption, Bau und Einführung</span><span lang="en">design, build and rollout</span></dd>
+    </div>
+    <div>
+      <dt><span lang="de">Einsatz</span><span lang="en">In use</span></dt>
+      <dd><span lang="de">im Team als Beta, weitere Abteilungen folgen</span><span lang="en">in the team as a beta, more departments to follow</span></dd>
+    </div>
+    <div>
+      <dt><span lang="de">Freigabe</span><span lang="en">Approval</span></dt>
+      <dd><span lang="de">nach außen immer einzeln</span><span lang="en">anything going out, one by one</span></dd>
+    </div>
+    <div>
+      <dt><span lang="de">Verteilung</span><span lang="en">Distribution</span></dt>
+      <dd><span lang="de">eine Anwendung, Updates automatisch</span><span lang="en">a single application, automatic updates</span></dd>
+    </div>
+  </dl>
+
+  <h2 class="abschnitt"><span lang="de">Die Ausgangslage</span><span lang="en">The starting point</span></h2>
+  <div class="prose" lang="de"><p>Ein Testautomatisierungs-Team pflegt viele Python-Pakete und Testprojekte in GitLab. Ein guter Teil der Arbeit wiederholt sich: Merge Requests begutachten, rote Pipelines lesen, dieselbe Änderung in vielen Repositories nachziehen. Für diese Arbeit habe ich beim Kunden einen Agenten konzipiert, gebaut und im Team eingeführt. Er läuft auf dem Arbeitsrechner, nutzt das vom Kunden freigegebene Sprachmodell und arbeitet in dem Projektordner, den man ihm gibt.</p></div>
+  <div class="prose" lang="en"><p>A test automation team maintains many Python packages and test projects in GitLab. A good share of the work repeats itself: reviewing merge requests, reading red pipelines, making the same change in many repositories. For this work I designed, built and rolled out an agent in the team at the client. It runs on the work computer, uses the language model approved by the client and works in the project folder it is given.</p></div>
+
+  <h2 class="abschnitt"><span lang="de">Was er übernimmt</span><span lang="en">What it takes on</span></h2>
+  <div class="prose" lang="de"><p>Er prüft Merge Requests nach den Vorgaben des Teams. Er liest rote Pipelines, sucht die Ursache und behebt sie lokal. Er schreibt Tests, und er zieht eine Änderung durch viele Repositories, die sonst jemand in jedem einzeln von Hand machen müsste.</p>
+  <p>Dazugekommen ist die Arbeit an Testfällen. Aus einer Anforderung leitet er Testfälle ab und legt sie in Xray an, manuell oder automatisiert. Steht im Auftrag nicht, welche Art gemeint ist, fragt er zuerst nach. Der umgekehrte Weg geht auch: Zu einem fertigen Robot-Test erstellt er den passenden Xray-Test. Robot-Tests, die er selbst schreibt, muss weiter jemand nachprüfen. Dieser Teil ist noch am wenigsten ausgereift.</p></div>
+  <div class="prose" lang="en"><p>It reviews merge requests against the team’s rules. It reads red pipelines, looks for the cause and fixes it locally. It writes tests, and it carries a change through many repositories that someone would otherwise have to make by hand in each one.</p>
+  <p>Working on test cases came later. From a requirement it derives test cases and creates them in Xray, manual or automated. If the request does not say which kind is meant, it asks first. The other direction works too: for a finished Robot test it creates the matching Xray test. Robot tests it writes itself still need someone to check them. This part is the least mature.</p></div>
+
+  <h2 class="abschnitt"><span lang="de">Wie er arbeitet</span><span lang="en">How it works</span></h2>
+  <figure class="ablauf auf">
+    <ol class="ablauf__liste">
+      <li><b><span lang="de">Auftrag</span><span lang="en">Task</span></b><span><span lang="de">Aufgabe im Chat, ein Projektordner als Rahmen</span><span lang="en">Task in the chat, one project folder as the frame</span></span></li>
+      <li><b><span lang="de">Lesen</span><span lang="en">Read</span></b><span><span lang="de">Dateien, Protokolle, Tickets und der passende Skill</span><span lang="en">Files, logs, tickets and the matching skill</span></span></li>
+      <li><b><span lang="de">Vorschlag</span><span lang="en">Proposal</span></b><span><span lang="de">Änderung als Diff oder Befehl</span><span lang="en">Change as a diff or a command</span></span></li>
+      <li class="mensch"><b><span lang="de">Freigabe</span><span lang="en">Approval</span></b><span><span lang="de">je nach Modus, nach außen immer</span><span lang="en">depending on the mode, always for anything going out</span></span></li>
+      <li><b><span lang="de">Ausführung</span><span lang="en">Run</span></b><span><span lang="de">Schreiben, Befehle, Tests</span><span lang="en">Write, commands, tests</span></span></li>
+      <li><b><span lang="de">Prüfung</span><span lang="en">Check</span></b><span><span lang="de">Prüfskripte rechnen das Ergebnis nach</span><span lang="en">Check scripts recompute the result</span></span></li>
+    </ol>
+    <figcaption>
+      <span lang="de">Ein Arbeitsschritt des Agenten. Gefüllter Punkt: hier entscheidet ein Mensch.</span>
+      <span lang="en">One step of the agent’s work. Filled dot: a human decides here.</span>
+    </figcaption>
+  </figure>
+
+  <div class="prose" lang="de"><p>Es gibt zwei Modi. Im Modus „Immer fragen“ zeigt der Agent jede Änderung und wartet auf eine Antwort. Im Modus „Automatisch“ ändert er Dateien im Projekt ohne Rückfrage. Was nach außen geht oder sich nicht zurücknehmen lässt, bestätigt in beiden Modi jedes Mal ein Mensch, zum Beispiel einen Push, einen Eintrag in Jira oder einen Kommentar in GitLab. In Jira liest und prüft er anfangs nur, das Schreiben schaltet man bewusst frei. Diese Regeln stehen im Code. Die Oberfläche ist nur auf dem eigenen Rechner erreichbar.</p></div>
+  <div class="prose" lang="en"><p>There are two modes. In “always ask” the agent shows every change and waits for an answer. In “automatic” it changes files in the project without asking. Anything that goes out or cannot be undone is approved by a human every single time in both modes, for example a push, an entry in Jira or a comment in GitLab. In Jira it only reads and checks at first; writing has to be switched on deliberately. These rules are in the code. The interface can only be reached from the same computer.</p></div>
+
+  <h2 class="abschnitt"><span lang="de">Wer ihn nutzt</span><span lang="en">Who uses it</span></h2>
+  <div class="prose" lang="de"><p>Am Anfang brauchte man Python und Git auf dem Rechner. Heute ist der Agent eine einzelne Anwendung, die man startet und die sich selbst aktualisiert. Beim ersten Start führt ein Assistent durch die Einrichtung. Für die Business Analyse gibt es eine eigene Rolle: Sie liest und schreibt in Jira, ändert aber keine Dateien und startet keine Befehle. Fehler und Wünsche melden alle direkt aus der Anwendung, daraus wird ein Ticket.</p></div>
+  <div class="prose" lang="en"><p>At first you needed Python and Git on your machine. Today the agent is a single application that you start and that updates itself. On first start, an assistant walks you through the setup. Business analysis has a role of its own: it reads and writes in Jira but changes no files and runs no commands. Everyone reports bugs and wishes straight from the application, and each report becomes a ticket.</p></div>
+
+  <h2 class="abschnitt"><span lang="de">Wie er wächst</span><span lang="en">How it grows</span></h2>
+  <div class="prose" lang="de"><p>Wie eine Aufgabe anzugehen ist, steht in Skills: kurze Vorgehensbeschreibungen, etwa für Review, Pipelines und Tests. Beim Start kennt der Agent von jedem Skill nur den Namen und den Anlass und liest den Rest nach, wenn er ihn braucht. Eine neue Aufgabe braucht deshalb eine neue Beschreibung, aber keinen neuen Code.</p>
+  <p>Für fachliche Aufgaben schreiben die Fachbereiche die Anweisungen selbst. Den Mechanismus dafür habe ich gebaut, das Fachwissen kommt von dort. Einen größeren Beitrag aus dem Kollegenkreis gibt es schon: eine Anleitung, mit der der Agent User Stories schreibt und bewertet.</p></div>
+  <div class="prose" lang="en"><p>How to approach a task is written down in skills: short procedures, for example for review, pipelines and tests. At start-up the agent only knows each skill’s name and when to use it, and reads the rest when it needs it. A new task therefore needs a new description, but no new code.</p>
+  <p>For business tasks, the business units write the instructions themselves. I built the mechanism for this; the expertise comes from them. There is already a larger contribution from colleagues: instructions with which the agent writes and assesses user stories.</p></div>
+
+  <h2 class="abschnitt"><span lang="de">Was ich nachprüfe</span><span lang="en">What I check</span></h2>
+  <div class="prose" lang="de"><p>Was der Agent als erledigt meldet, rechnen Prüfskripte nach: ob eine Änderung in allen betroffenen Repositories angekommen ist, ob jede geforderte Datei existiert und Inhalt hat, wie hoch die Abdeckung über die ganze Testsuite ist. Die Skripte sehen nur die Dateien, den Bericht des Agenten lesen sie nicht. Der Agent selbst hat eine eigene Testsuite, die vor jeder neuen Version läuft.</p></div>
+  <div class="prose" lang="en"><p>Whatever the agent reports as done, check scripts recompute: whether a change has reached every affected repository, whether every required file exists and has content, how high the coverage is across the whole test suite. The scripts only look at the files; they do not read the agent’s report. The agent itself has its own test suite, which runs before every new version.</p></div>
+
+  <h2 class="abschnitt"><span lang="de">Der bisher größte Einsatz</span><span lang="en">The biggest job so far</span></h2>
+  <div class="prose" lang="de"><p>Mit dem Agenten habe ich viele kleine Pakete zu wenigen größeren zusammengeführt, jedes mit seiner vollständigen Git-Historie. Weil die Übernahme deterministisch ist, lässt sie sich wiederholen und holt nur nach, was inzwischen dazugekommen ist. Danach wurden die abhängigen Projekte auf die neuen Pakete umgestellt.</p></div>
+  <div class="prose" lang="en"><p>With the agent I merged many small packages into a few larger ones, each with its complete Git history. Because the import is deterministic, it can be repeated and only brings in what has been added since. After that, the dependent projects were switched to the new packages.</p></div>
+
+  <h2 class="abschnitt"><span lang="de">Stand</span><span lang="en">Status</span></h2>
+  <div class="prose" lang="de"><p>Im Team läuft der Agent als Beta. Vorgestellt habe ich ihn auch außerhalb der Testautomatisierung, die Ausweitung auf weitere Abteilungen wird vorbereitet. Code und Agent gehören dem Auftraggeber und sind nicht öffentlich.</p></div>
+  <div class="prose" lang="en"><p>In the team the agent runs as a beta. I have also presented it outside test automation, and extending it to further departments is being prepared. Code and agent belong to the client and are not public.</p></div>
+
+</main>
+
+<footer class="wrap footer">
+  <span>&copy; 2026 Fouad Boudouhi ·
+    <a href="index.html"><span lang="de">Startseite</span><span lang="en">Home</span></a> ·
+    <a href="datenschutz.html"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a>
+  </span>
+  <span><span lang="de">Stand: Dezember 2026</span><span lang="en">Last updated: December 2026</span></span>
+</footer>
+
+<script src="assets/app.js?v=5e9741f0" defer></script>
+</body>
+</html>

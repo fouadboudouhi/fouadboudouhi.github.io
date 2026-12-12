@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="de" data-lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UFT-Tests nach Playwright übersetzen — Fouad Boudouhi</title>
+<meta name="description" content="Prototyp eines Parsers, der UFT-One-Tests aus VBScript nach Playwright und Robot Framework übersetzt. Nach festen Regeln, mit einem Bericht zu jeder Anweisung.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0e1117">
+<!-- Vorschau beim Teilen -->
+<link rel="canonical" href="https://fouad-boudouhi.de/uft-migration.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://fouad-boudouhi.de/uft-migration.html">
+<meta property="og:site_name" content="Fouad Boudouhi">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="UFT-Tests nach Playwright übersetzen — Fouad Boudouhi">
+<meta property="og:description" content="VBScript läuft aus. Ein Parser übersetzt UFT-One-Tests nach Playwright, mit einem Bericht zu jeder Anweisung.">
+<meta property="og:image" content="https://fouad-boudouhi.de/assets/og/uft-migration.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="UFT-Tests nach Playwright übersetzen — Fouad Boudouhi">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0b0c'/%3E%3Ctext x='16' y='22' font-family='system-ui,sans-serif' font-weight='500' font-size='15' fill='%23f4f2ee' text-anchor='middle'%3EFB%3C/text%3E%3C/svg%3E">
+<script>(function(d){d.classList.add("js");try{if(localStorage.getItem("fb-theme")==="light"){d.setAttribute("data-theme","light");var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content","#f6f5f2")}var l=localStorage.getItem("fb-lang")||(navigator.language||"de").slice(0,2);l=l==="en"?"en":"de";d.setAttribute("lang",l);d.setAttribute("data-lang",l)}catch(e){}})(document.documentElement)</script>
+<link rel="preload" href="assets/fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/satoshi-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/styles.css?v=b797e041">
+</head>
+<body>
+
+<div id="schein"></div>
+
+<a class="skip-link" href="#main"><span lang="de">Zum Inhalt springen</span><span lang="en">Skip to content</span></a>
+
+<header class="topbar" id="kopf">
+  <div class="wrap topbar__inner">
+    <a class="topbar__name" href="index.html">Fouad Boudouhi</a>
+    <nav class="topbar__nav" aria-label="Hauptnavigation">
+      <a href="index.html#projekte"><span lang="de">Alle Projekte</span><span lang="en">All projects</span></a>
+      <span class="langswitch" role="group" aria-label="Sprache / Language">
+        <button type="button" data-set-lang="de" aria-pressed="true">DE</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </span>
+      <button type="button" class="themeswitch" data-toggle-theme aria-pressed="false" aria-label="Hell / Dunkel umschalten · Light / dark" title="Hell / Dunkel">
+        <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6.4" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 1.6a6.4 6.4 0 0 1 0 12.8z" fill="currentColor"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap projektseite">
+
+  <a class="back" href="index.html#projekte">&larr; <span lang="de">zurück zur Startseite</span><span lang="en">back to the home page</span></a>
+
+  <h1><span lang="de">UFT-Tests nach Playwright übersetzen</span><span lang="en">Translating UFT tests to Playwright</span></h1>
+  <p class="projektseite__unter">
+    <span lang="de">Ein Parser übersetzt alte Testskripte nach festen Regeln und sagt zu jeder Anweisung, was aus ihr wurde.</span>
+    <span lang="en">A parser translates old test scripts by fixed rules and reports, for every statement, what became of it.</span>
+  </p>
+
+  <p class="projektseite__meta">
+    <span>2026</span>
+    <span>SPIRIT-TESTING</span>
+    <span><span lang="de">Prototyp</span><span lang="en">Prototype</span></span>
+    <span>JavaScript</span>
+  </p>
+
+  <dl class="kennzahlen">
+    <div>
+      <dt><span lang="de">Quelle</span><span lang="en">Source</span></dt>
+      <dd><span lang="de">UFT One, VBScript</span><span lang="en">UFT One, VBScript</span></dd>
+    </div>
+    <div>
+      <dt><span lang="de">Ziele</span><span lang="en">Targets</span></dt>
+      <dd><span lang="de">Playwright, Robot Framework, eigenes Testformat</span><span lang="en">Playwright, Robot Framework, in-house test format</span></dd>
+    </div>
+    <div>
+      <dt><span lang="de">Verfahren</span><span lang="en">Method</span></dt>
+      <dd><span lang="de">feste Regeln, keine KI</span><span lang="en">fixed rules, no AI</span></dd>
+    </div>
+    <div>
+      <dt><span lang="de">Beispiel</span><span lang="en">Example</span></dt>
+      <dd><span lang="de">acht Testfälle, 150 Anweisungen</span><span lang="en">eight test cases, 150 statements</span></dd>
+    </div>
+  </dl>
+
+  <h2 class="abschnitt"><span lang="de">Der Anlass</span><span lang="en">The reason</span></h2>
+  <div class="prose" lang="de"><p>UFT One ist ein verbreitetes Werkzeug für automatisierte Oberflächentests. Die Skripte sind in VBScript geschrieben, und Microsoft schaltet VBScript in Windows schrittweise ab. Wer viele solcher Tests hat, muss sie früher oder später übertragen. Von Hand dauert das lange, und vorher weiß niemand genau, wie viel sich überhaupt übernehmen lässt.</p></div>
+  <div class="prose" lang="en"><p>UFT One is a widely used tool for automated UI tests. Its scripts are written in VBScript, and Microsoft is phasing VBScript out of Windows. Anyone with many such tests will have to move them sooner or later. By hand that takes a long time, and nobody knows in advance how much can be carried over.</p></div>
+
+  <h2 class="abschnitt"><span lang="de">Wie der Parser arbeitet</span><span lang="en">How the parser works</span></h2>
+  <figure class="ablauf auf">
+    <ol class="ablauf__liste">
+      <li><b><span lang="de">Lesen</span><span lang="en">Read</span></b><span><span lang="de">Skripte, Objekte und Umgebung aus dem UFT-Export</span><span lang="en">Scripts, objects and environment from the UFT export</span></span></li>
+      <li><b><span lang="de">Erkennen</span><span lang="en">Recognise</span></b><span><span lang="de">je Anweisung eine Regel</span><span lang="en">one rule per statement</span></span></li>
+      <li><b><span lang="de">Muster</span><span lang="en">Patterns</span></b><span><span lang="de">Folgen über mehrere Zeilen, etwa ein Download</span><span lang="en">Sequences across lines, such as a download</span></span></li>
+      <li><b><span lang="de">Objekte</span><span lang="en">Objects</span></b><span><span lang="de">UFT-Objekte werden Locators</span><span lang="en">UFT objects become locators</span></span></li>
+      <li><b><span lang="de">Ausgabe</span><span lang="en">Output</span></b><span><span lang="de">je Ziel eine Fassung</span><span lang="en">one version per target</span></span></li>
+      <li><b><span lang="de">Bericht</span><span lang="en">Report</span></b><span><span lang="de">jede Anweisung mit Ergebnis</span><span lang="en">every statement with its result</span></span></li>
+    </ol>
+    <figcaption>
+      <span lang="de">Zwischen Lesen und Ausgabe steht ein neutrales Modell dessen, was der Test tut. Ein weiteres Ziel braucht nur eine weitere Ausgabe.</span>
+      <span lang="en">Between reading and output there is a neutral model of what the test does. Another target only needs another output.</span>
+    </figcaption>
+  </figure>
+
+  <figure class="vergleich auf">
+    <p class="vergleich__titel">UFT One, VBScript</p>
+    <pre tabindex="0"><code>'Suchbegriff eingeben
+Browser("Shop").Page("Shop").WebEdit("Suche").Set "grey"
+Browser("Shop").Page("Shop").WebButton("Suche starten").Click
+Browser("Shop").Page("Suchergebnis").Sync
+wait 2
+'Treffer prüfen
+If Not Browser("Shop").Page("Suchergebnis").Link("Treffer").Exist(10) Then
+    Reporter.ReportEvent micFail, "Suche", "Grey jacket wurde nicht gefunden"
+    ExitTest
+End If</code></pre>
+    <p class="vergleich__titel">Playwright, TypeScript</p>
+    <pre tabindex="0"><code>await test.step("Suchbegriff eingeben", async () =&gt; {
+  await O.txtSuche(page).fill("grey");
+  await O.btnSucheStarten(page).click();
+});
+await test.step("Treffer prüfen", async () =&gt; {
+  await expect(O.lnkTreffer(page), "Grey jacket wurde nicht gefunden")
+    .toBeVisible({ timeout: 10000 });
+});</code></pre>
+    <figcaption>
+      <span lang="de">Ausschnitt aus dem Beispiel, Namen gekürzt. Die Kommentare werden zu Schritt-Titeln. Das feste Warten und der Sync entfallen, weil Playwright selbst wartet.</span>
+      <span lang="en">Excerpt from the example, names shortened. Comments become step titles. The fixed wait and the sync are dropped, because Playwright waits on its own.</span>
+    </figcaption>
+  </figure>
+
+  <div class="prose" lang="de"><p>Davor steht eine Inventur. Ein Skript zählt in einem UFT-Bestand, welche Anweisungen vorkommen und welcher Anteil sich automatisch, mit Nacharbeit oder nur von Hand übertragen lässt. Es liest nur und läuft dort, wo die Tests liegen.</p></div>
+  <div class="prose" lang="en"><p>An inventory comes first. A script counts which statements occur in a UFT portfolio and what share can be carried over automatically, with rework or only by hand. It only reads, and it runs where the tests are.</p></div>
+
+  <h2 class="abschnitt"><span lang="de">Das Beispiel</span><span lang="en">The example</span></h2>
+  <div class="prose" lang="de"><p>Zum Zeigen habe ich acht UFT-Testfälle für einen öffentlichen Demo-Shop übersetzt, zusammen 150 Anweisungen. 80 davon wurden zu Testschritten. 26 Kommentare wurden zu Schritt-Titeln, 26 Anweisungen entfielen mit Begründung, zum Beispiel feste Wartezeiten, und 18 waren reine Struktur. Offen blieb keine. Die acht übersetzten Tests liefen mit Playwright fehlerfrei durch, ebenso in unserer Testmanagement-Plattform.</p></div>
+  <div class="prose" lang="en"><p>To show it working, I translated eight UFT test cases for a public demo shop, 150 statements in total. 80 of them became test steps. 26 comments became step titles, 26 statements were dropped with a reason, for example fixed waits, and 18 were pure structure. None were left open. The eight translated tests ran without errors in Playwright, and in our test management platform as well.</p></div>
+
+  <h2 class="abschnitt"><span lang="de">Grenzen</span><span lang="en">Limits</span></h2>
+  <div class="prose" lang="de"><p>Manche Schritte verhalten sich im Ziel etwas anders als im Original, und der Bericht nennt jede dieser Stellen. Nicht übertragbar sind Objekte, die UFT nur am Bild erkennt. Verschlüsselte Kennwörter muss man neu hinterlegen. Die Ausgabe für Robot Framework wird erzeugt, ist aber noch nicht in einem Lauf geprüft.</p></div>
+  <div class="prose" lang="en"><p>Some steps behave slightly differently in the target than in the original, and the report names every one of them. Objects that UFT only recognises by image cannot be carried over. Encrypted passwords have to be stored again. The output for Robot Framework is generated but has not been checked in a run yet.</p></div>
+
+  <h2 class="abschnitt"><span lang="de">Stand</span><span lang="en">Status</span></h2>
+  <div class="prose" lang="de"><p>Der Parser ist ein Prototyp und bei SPIRIT-TESTING entstanden. Der Code ist nicht öffentlich.</p></div>
+  <div class="prose" lang="en"><p>The parser is a prototype and was built at SPIRIT-TESTING. The code is not public.</p></div>
+
+</main>
+
+<footer class="wrap footer">
+  <span>&copy; 2026 Fouad Boudouhi ·
+    <a href="index.html"><span lang="de">Startseite</span><span lang="en">Home</span></a> ·
+    <a href="datenschutz.html"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a>
+  </span>
+  <span><span lang="de">Stand: Dezember 2026</span><span lang="en">Last updated: December 2026</span></span>
+</footer>
+
+<script src="assets/app.js?v=5e9741f0" defer></script>
+</body>
+</html>

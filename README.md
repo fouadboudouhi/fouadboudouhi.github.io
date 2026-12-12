@@ -6,8 +6,11 @@ keine Abhängigkeit von außen; die Schrift liegt mit im Repository.
 ```
 index.html                  die Startseite, Deutsch und Englisch in einer Datei
 agentische-entwicklung.html
+ki-agent.html
+ki-qa-team.html
+uft-migration.html
 investment-plattform.html
-volumora.html               die sechs Projektseiten
+volumora.html               die neun Projektseiten
 prepora.html
 testautomatisierung.html
 porsche.html
@@ -61,7 +64,8 @@ trotzdem sichtbar (die Animation hängt an einer `js`-Klasse, die das Skript sel
 
 ```
 Hero · 01 Schwerpunkte · 02 Werdegang · 03 Fähigkeiten · 04 Projekte · 05 Kontakt
-Projektseiten: agentische-entwicklung.html (Ablauf + Messung), investment-plattform.html,
+Projektseiten: agentische-entwicklung.html (Ablauf + Messung), ki-agent.html,
+ki-qa-team.html, uft-migration.html, investment-plattform.html,
 volumora.html, prepora.html, testautomatisierung.html, porsche.html
 ```
 

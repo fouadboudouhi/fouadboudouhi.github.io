@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Agentischer Entwicklungsprozess im Team — Fouad Boudouhi</title>
-<meta name="description" content="Sechs Stufen vom Ticket bis zur Abnahme, Agenten in getrennten Rollen, Freigabe und Merge durch Menschen. Vorher und nachher gemessen an den Pull Requests eines Produktteams.">
+<meta name="description" content="Sechs Stufen vom Ticket bis zur Abnahme, Agenten in getrennten Rollen, Menschen an zwei festen Stellen. Vorher und nachher gemessen an den Pull Requests eines Produktteams.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#0e1117">
 <!-- Vorschau beim Teilen -->
@@ -14,7 +14,7 @@
 <meta property="og:site_name" content="Fouad Boudouhi">
 <meta property="og:locale" content="de_DE">
 <meta property="og:title" content="Agentischer Entwicklungsprozess im Team — Fouad Boudouhi">
-<meta property="og:description" content="Sechs Stufen mit festen Übergaben, Agenten in getrennten Rollen, Freigabe und Merge durch Menschen. Vorher und nachher gemessen: ×7,0 Pull Requests je Woche.">
+<meta property="og:description" content="Sechs Stufen mit festen Übergaben, Agenten in getrennten Rollen, Menschen an zwei festen Stellen. Über elf Wochen gemessen: ×6,0 Pull Requests je Woche.">
 <meta property="og:image" content="https://fouad-boudouhi.de/assets/og/agentische-entwicklung.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -24,7 +24,7 @@
 <script>(function(d){d.classList.add("js");try{if(localStorage.getItem("fb-theme")==="light"){d.setAttribute("data-theme","light");var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content","#f6f5f2")}var l=localStorage.getItem("fb-lang")||(navigator.language||"de").slice(0,2);l=l==="en"?"en":"de";d.setAttribute("lang",l);d.setAttribute("data-lang",l)}catch(e){}})(document.documentElement)</script>
 <link rel="preload" href="assets/fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/satoshi-500.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/styles.css?v=a74c932e">
+<link rel="stylesheet" href="assets/styles.css?v=b797e041">
 </head>
 <body>
 
@@ -72,7 +72,7 @@
     </div>
     <div>
       <dt><span lang="de">Zeitraum</span><span lang="en">Period</span></dt>
-      <dd><span lang="de">31.03. bis 09.10.2026</span><span lang="en">31 March to 9 October 2026</span></dd>
+      <dd><span lang="de">31.03. bis 11.12.2026</span><span lang="en">31 March to 11 December 2026</span></dd>
     </div>
     <div>
       <dt><span lang="de">Datenquelle</span><span lang="en">Data source</span></dt>
@@ -80,7 +80,7 @@
     </div>
     <div>
       <dt><span lang="de">Ergebnis</span><span lang="en">Result</span></dt>
-      <dd><span lang="de">×7,0 Pull Requests je Woche</span><span lang="en">×7.0 pull requests per week</span></dd>
+      <dd><span lang="de">×6,0 Pull Requests je Woche</span><span lang="en">×6.0 pull requests per week</span></dd>
     </div>
   </dl>
 
@@ -98,77 +98,91 @@
       <li class="mensch"><b><span lang="de">Abnahme</span><span lang="en">Sign-off</span></b><span><span lang="de">Ein Mensch prüft, nimmt ab und mergt</span><span lang="en">A human reviews, signs off and merges</span></span></li>
     </ol>
     <figcaption>
-      <span lang="de">Jede Stufe übergibt der nächsten das genannte Ergebnis; ohne dieses Ergebnis startet die nächste nicht. Gefüllte Punkte: hier entscheidet ein Mensch.</span>
-      <span lang="en">Each stage hands the next the result named here; without it, the next stage does not start. Filled dots: a human decides here.</span>
+      <span lang="de">Der Ablauf, wie ich ihn im September 2026 eingeführt habe. Jede Stufe übergibt der nächsten das genannte Ergebnis; ohne dieses Ergebnis startet die nächste nicht. Gefüllte Punkte: hier entscheidet ein Mensch.</span>
+      <span lang="en">The process as I introduced it in September 2026. Each stage hands the next the result named here; without it, the next stage does not start. Filled dots: a human decides here.</span>
     </figcaption>
   </figure>
 
-  <div class="prose" lang="de"><p>Die Agenten arbeiten in getrennten Rollen für Planung, Umsetzung und Review, mit definierten Übergaben dazwischen. An zwei Stellen steht ein Mensch im Ablauf: Riskante Änderungen gibt jemand aus dem Team frei, und gemergt wird erst nach einem menschlichen Review. Eine eigene Sicherheitsprüfung läuft vor der Abnahme. Die Regeln dafür habe ich aufgeschrieben und das Team darin eingearbeitet.</p></div>
-  <div class="prose" lang="en"><p>The agents work in separate roles for planning, implementation and review, with defined handovers in between. A human is in the loop at two points: someone on the team approves risky changes, and nothing is merged without a human review. A dedicated security check runs before sign-off. I wrote the rules down and onboarded the team.</p></div>
+  <div class="prose" lang="de"><p>Die Agenten arbeiten in getrennten Rollen für Planung, Umsetzung und Review, mit definierten Übergaben dazwischen. An zwei Stellen habe ich einen Menschen vorgesehen: Riskante Änderungen gibt jemand aus dem Team frei, und vor dem Merge steht ein menschliches Review. Eine eigene Sicherheitsprüfung läuft vor der Abnahme. Die Regeln dafür habe ich aufgeschrieben und das Team darin eingearbeitet.</p></div>
+  <div class="prose" lang="en"><p>The agents work in separate roles for planning, implementation and review, with defined handovers in between. I put a human at two points: someone on the team approves risky changes, and a human review comes before the merge. A dedicated security check runs before sign-off. I wrote the rules down and onboarded the team.</p></div>
 
   <h2 class="abschnitt"><span lang="de">Die Messung</span><span lang="en">The measurement</span></h2>
-  <div class="prose" lang="de"><p>Gemessen habe ich an den gemergten Pull Requests des Repositories, ausgelesen aus GitHub. Vorher sind das gut 25 Wochen mit 721 Pull Requests, vom Anlegen des Repositories am 31. März bis zum Umstieg am Freitag, dem 25. September; nachher zwei Wochen mit 407, bis zum 9. Oktober. Die Kennzahlen sind in beiden Zeiträumen dieselben: Pull Requests je Woche, Zeit bis zum Merge, Änderungswünsche und Nachbesserungsrunden je Pull Request und die Größe der Änderungen.</p></div>
-  <div class="prose" lang="en"><p>I measured on the repository's merged pull requests, pulled from GitHub: a good 25 weeks and 721 pull requests before, from the creation of the repository on 31 March to the switch on Friday 25 September; two weeks and 407 after, up to 9 October. The metrics are the same for both periods: pull requests per week, time to merge, change requests and rework rounds per pull request, and the size of the changes.</p></div>
+  <div class="prose" lang="de"><p>Gemessen habe ich an den gemergten Pull Requests des Repositories, ausgelesen aus GitHub. Vorher sind das gut 25 Wochen mit 721 Pull Requests, vom Anlegen des Repositories am 31. März bis zum Umstieg am Freitag, dem 25. September. Nachher sind es elf Wochen mit 1874, bis zum 11. Dezember.</p>
+  <p>Zeit bis zum Merge, Änderungswünsche und Nachbesserungsrunden vergleiche ich nur bis zum 31. Oktober, das sind 977 Pull Requests. Für 99 % davon liegt die Freigabe eines zweiten Kontos aus dem Team vor, vorher waren es 81 %. Im November hat sich das Review im Team geändert, deshalb sind diese drei Werte danach nicht mehr vergleichbar.</p></div>
+  <div class="prose" lang="en"><p>I measured on the repository's merged pull requests, pulled from GitHub: a good 25 weeks and 721 pull requests before, from the creation of the repository on 31 March to the switch on Friday 25 September; eleven weeks and 1,874 after, up to 11 December.</p>
+  <p>Time to merge, change requests and rework rounds I only compare up to 31 October, which is 977 pull requests. 99 % of those carry an approval from a second account on the team, against 81 % before. In November the way the team reviews changed, so these three figures are no longer comparable after that.</p></div>
 
   <div class="zahlen">
-    <div class="zahl auf"><span class="w" data-ziel="7.0" data-nk="1" data-pre="×"></span><span class="b"><span lang="de">Pull Requests je Woche</span><span lang="en">Pull requests per week</span></span></div>
-    <div class="zahl auf"><span class="w" data-ziel="72" data-nk="0" data-pre="−" data-suf="%"></span><span class="b"><span lang="de">Änderungswünsche je Pull Request</span><span lang="en">Change requests per pull request</span></span></div>
-    <div class="zahl auf"><span class="w" data-ziel="56" data-nk="0" data-pre="−" data-suf="%"></span><span class="b"><span lang="de">Median bis zum Merge</span><span lang="en">Median time to merge</span></span></div>
-    <div class="zahl auf"><span class="w" data-ziel="11" data-nk="0" data-pre="+" data-suf="%"></span><span class="b"><span lang="de">PR-Größe, Median (Gegenprobe)</span><span lang="en">PR size, median (counter-check)</span></span></div>
+    <div class="zahl auf"><span class="w" data-ziel="6.0" data-nk="1" data-pre="×"></span><span class="b"><span lang="de">Pull Requests je Woche</span><span lang="en">Pull requests per week</span></span></div>
+    <div class="zahl auf"><span class="w" data-ziel="66" data-nk="0" data-pre="−" data-suf="%"></span><span class="b"><span lang="de">Änderungswünsche je Pull Request, bis Ende Oktober</span><span lang="en">Change requests per pull request, to end of October</span></span></div>
+    <div class="zahl auf"><span class="w" data-ziel="60" data-nk="0" data-pre="−" data-suf="%"></span><span class="b"><span lang="de">Median bis zum Merge, bis Ende Oktober</span><span lang="en">Median time to merge, to end of October</span></span></div>
+    <div class="zahl auf"><span class="w" data-ziel="39" data-nk="0" data-pre="+" data-suf="%"></span><span class="b"><span lang="de">PR-Größe, Median (Gegenprobe)</span><span lang="en">PR size, median (counter-check)</span></span></div>
   </div>
 
   <figure class="chart auf">
-    <svg viewBox="0 0 960 300" role="img" aria-label="Gemergte Pull Requests je Kalenderwoche, 28 Wochen. Vor der Umstellung zwischen 4 und 76 je Woche, danach 216 und 190.">
-      <line class="netz" x1="46" y1="146.8" x2="950" y2="146.8"/>
-      <text class="achse" x="36" y="150.8" text-anchor="end">100</text>
-      <line class="netz" x1="46" y1="49.6" x2="950" y2="49.6"/>
-      <text class="achse" x="36" y="53.6" text-anchor="end">200</text>
+    <svg viewBox="0 0 960 300" role="img" aria-label="Gemergte Pull Requests je Kalenderwoche, 37 Wochen. Vor der Umstellung zwischen 4 und 76 je Woche, danach zwischen 70 und 370.">
+      <line class="netz" x1="46" y1="188.3" x2="950" y2="188.3"/>
+      <text class="achse" x="36" y="192.3" text-anchor="end">100</text>
+      <line class="netz" x1="46" y1="132.6" x2="950" y2="132.6"/>
+      <text class="achse" x="36" y="136.6" text-anchor="end">200</text>
+      <line class="netz" x1="46" y1="77.0" x2="950" y2="77.0"/>
+      <text class="achse" x="36" y="81.0" text-anchor="end">300</text>
       <line class="basis" x1="46" y1="244" x2="950" y2="244"/>
-      <g class="balken"><title>KW 14: 4 gemergte Pull Requests</title><rect x="46.0" y="240.1" width="29.3" height="3.9" rx="2"/></g>
-      <g class="balken"><title>KW 15: 29 gemergte Pull Requests</title><rect x="78.3" y="215.8" width="29.3" height="28.2" rx="2"/></g>
-      <g class="balken"><title>KW 16: 4 gemergte Pull Requests</title><rect x="110.6" y="240.1" width="29.3" height="3.9" rx="2"/></g>
-      <g class="balken"><title>KW 17: 24 gemergte Pull Requests</title><rect x="142.9" y="220.7" width="29.3" height="23.3" rx="2"/></g>
-      <g class="balken"><title>KW 18: 25 gemergte Pull Requests</title><rect x="175.1" y="219.7" width="29.3" height="24.3" rx="2"/></g>
-      <g class="balken"><title>KW 19: 11 gemergte Pull Requests</title><rect x="207.4" y="233.3" width="29.3" height="10.7" rx="2"/></g>
-      <g class="balken"><title>KW 20: 9 gemergte Pull Requests</title><rect x="239.7" y="235.2" width="29.3" height="8.8" rx="2"/></g>
-      <g class="balken"><title>KW 21: 23 gemergte Pull Requests</title><rect x="272.0" y="221.6" width="29.3" height="22.4" rx="2"/></g>
-      <g class="balken"><title>KW 22: 14 gemergte Pull Requests</title><rect x="304.3" y="230.4" width="29.3" height="13.6" rx="2"/></g>
-      <g class="balken"><title>KW 23: 5 gemergte Pull Requests</title><rect x="336.6" y="239.1" width="29.3" height="4.9" rx="2"/></g>
-      <g class="balken"><title>KW 24: 11 gemergte Pull Requests</title><rect x="368.9" y="233.3" width="29.3" height="10.7" rx="2"/></g>
-      <g class="balken"><title>KW 25: 34 gemergte Pull Requests</title><rect x="401.1" y="210.9" width="29.3" height="33.1" rx="2"/></g>
-      <g class="balken"><title>KW 26: 55 gemergte Pull Requests</title><rect x="433.4" y="190.5" width="29.3" height="53.5" rx="2"/></g>
-      <g class="balken"><title>KW 27: 60 gemergte Pull Requests</title><rect x="465.7" y="185.7" width="29.3" height="58.3" rx="2"/></g>
-      <g class="balken"><title>KW 28: 21 gemergte Pull Requests</title><rect x="498.0" y="223.6" width="29.3" height="20.4" rx="2"/></g>
-      <g class="balken"><title>KW 29: 45 gemergte Pull Requests</title><rect x="530.3" y="200.2" width="29.3" height="43.8" rx="2"/></g>
-      <g class="balken"><title>KW 30: 76 gemergte Pull Requests</title><rect x="562.6" y="170.1" width="29.3" height="73.9" rx="2"/></g>
-      <g class="balken"><title>KW 31: 22 gemergte Pull Requests</title><rect x="594.9" y="222.6" width="29.3" height="21.4" rx="2"/></g>
-      <g class="balken"><title>KW 32: 11 gemergte Pull Requests</title><rect x="627.1" y="233.3" width="29.3" height="10.7" rx="2"/></g>
-      <g class="balken"><title>KW 33: 15 gemergte Pull Requests</title><rect x="659.4" y="229.4" width="29.3" height="14.6" rx="2"/></g>
-      <g class="balken"><title>KW 34: 11 gemergte Pull Requests</title><rect x="691.7" y="233.3" width="29.3" height="10.7" rx="2"/></g>
-      <g class="balken"><title>KW 35: 32 gemergte Pull Requests</title><rect x="724.0" y="212.9" width="29.3" height="31.1" rx="2"/></g>
-      <g class="balken"><title>KW 36: 27 gemergte Pull Requests</title><rect x="756.3" y="217.8" width="29.3" height="26.2" rx="2"/></g>
-      <g class="balken"><title>KW 37: 32 gemergte Pull Requests</title><rect x="788.6" y="212.9" width="29.3" height="31.1" rx="2"/></g>
-      <g class="balken"><title>KW 38: 51 gemergte Pull Requests</title><rect x="820.9" y="194.4" width="29.3" height="49.6" rx="2"/></g>
-      <g class="balken"><title>KW 39: 71 gemergte Pull Requests</title><rect x="853.1" y="175.0" width="29.3" height="69.0" rx="2"/></g>
-      <g class="balken balken--neu"><title>KW 40: 216 gemergte Pull Requests</title><rect x="885.4" y="34.0" width="29.3" height="210.0" rx="2"/></g>
-      <g class="balken balken--neu"><title>KW 41: 190 gemergte Pull Requests</title><rect x="917.7" y="59.3" width="29.3" height="184.7" rx="2"/></g>
-      <line class="marke-linie" x1="885.4" y1="22" x2="885.4" y2="244"/>
-      <text class="marke-text" x="873" y="70" text-anchor="end" lang="de">Umstellung</text>
-      <text class="marke-text" x="873" y="70" text-anchor="end" lang="en">Switch</text>
-      <text class="wert" x="900.1" y="26.0" text-anchor="middle">216</text>
+      <g class="balken"><title>KW 14: 4 gemergte Pull Requests</title><rect x="46.0" y="241.8" width="21.5" height="2.2" rx="2"/></g>
+      <g class="balken"><title>KW 15: 29 gemergte Pull Requests</title><rect x="70.5" y="227.9" width="21.5" height="16.1" rx="2"/></g>
+      <g class="balken"><title>KW 16: 4 gemergte Pull Requests</title><rect x="95.0" y="241.8" width="21.5" height="2.2" rx="2"/></g>
+      <g class="balken"><title>KW 17: 24 gemergte Pull Requests</title><rect x="119.5" y="230.6" width="21.5" height="13.4" rx="2"/></g>
+      <g class="balken"><title>KW 18: 25 gemergte Pull Requests</title><rect x="144.1" y="230.1" width="21.5" height="13.9" rx="2"/></g>
+      <g class="balken"><title>KW 19: 11 gemergte Pull Requests</title><rect x="168.6" y="237.9" width="21.5" height="6.1" rx="2"/></g>
+      <g class="balken"><title>KW 20: 9 gemergte Pull Requests</title><rect x="193.1" y="239.0" width="21.5" height="5.0" rx="2"/></g>
+      <g class="balken"><title>KW 21: 23 gemergte Pull Requests</title><rect x="217.6" y="231.2" width="21.5" height="12.8" rx="2"/></g>
+      <g class="balken"><title>KW 22: 14 gemergte Pull Requests</title><rect x="242.1" y="236.2" width="21.5" height="7.8" rx="2"/></g>
+      <g class="balken"><title>KW 23: 5 gemergte Pull Requests</title><rect x="266.6" y="241.2" width="21.5" height="2.8" rx="2"/></g>
+      <g class="balken"><title>KW 24: 11 gemergte Pull Requests</title><rect x="291.1" y="237.9" width="21.5" height="6.1" rx="2"/></g>
+      <g class="balken"><title>KW 25: 34 gemergte Pull Requests</title><rect x="315.6" y="225.1" width="21.5" height="18.9" rx="2"/></g>
+      <g class="balken"><title>KW 26: 55 gemergte Pull Requests</title><rect x="340.2" y="213.4" width="21.5" height="30.6" rx="2"/></g>
+      <g class="balken"><title>KW 27: 60 gemergte Pull Requests</title><rect x="364.7" y="210.6" width="21.5" height="33.4" rx="2"/></g>
+      <g class="balken"><title>KW 28: 21 gemergte Pull Requests</title><rect x="389.2" y="232.3" width="21.5" height="11.7" rx="2"/></g>
+      <g class="balken"><title>KW 29: 45 gemergte Pull Requests</title><rect x="413.7" y="218.9" width="21.5" height="25.1" rx="2"/></g>
+      <g class="balken"><title>KW 30: 76 gemergte Pull Requests</title><rect x="438.2" y="201.7" width="21.5" height="42.3" rx="2"/></g>
+      <g class="balken"><title>KW 31: 22 gemergte Pull Requests</title><rect x="462.7" y="231.8" width="21.5" height="12.2" rx="2"/></g>
+      <g class="balken"><title>KW 32: 11 gemergte Pull Requests</title><rect x="487.2" y="237.9" width="21.5" height="6.1" rx="2"/></g>
+      <g class="balken"><title>KW 33: 15 gemergte Pull Requests</title><rect x="511.8" y="235.6" width="21.5" height="8.4" rx="2"/></g>
+      <g class="balken"><title>KW 34: 11 gemergte Pull Requests</title><rect x="536.3" y="237.9" width="21.5" height="6.1" rx="2"/></g>
+      <g class="balken"><title>KW 35: 32 gemergte Pull Requests</title><rect x="560.8" y="226.2" width="21.5" height="17.8" rx="2"/></g>
+      <g class="balken"><title>KW 36: 27 gemergte Pull Requests</title><rect x="585.3" y="229.0" width="21.5" height="15.0" rx="2"/></g>
+      <g class="balken"><title>KW 37: 32 gemergte Pull Requests</title><rect x="609.8" y="226.2" width="21.5" height="17.8" rx="2"/></g>
+      <g class="balken"><title>KW 38: 51 gemergte Pull Requests</title><rect x="634.3" y="215.6" width="21.5" height="28.4" rx="2"/></g>
+      <g class="balken"><title>KW 39: 71 gemergte Pull Requests</title><rect x="658.8" y="204.5" width="21.5" height="39.5" rx="2"/></g>
+      <g class="balken balken--neu"><title>KW 40: 216 gemergte Pull Requests</title><rect x="683.4" y="123.7" width="21.5" height="120.3" rx="2"/></g>
+      <g class="balken balken--neu"><title>KW 41: 190 gemergte Pull Requests</title><rect x="707.9" y="138.2" width="21.5" height="105.8" rx="2"/></g>
+      <g class="balken balken--neu"><title>KW 42: 139 gemergte Pull Requests</title><rect x="732.4" y="166.6" width="21.5" height="77.4" rx="2"/></g>
+      <g class="balken balken--neu"><title>KW 43: 70 gemergte Pull Requests</title><rect x="756.9" y="205.0" width="21.5" height="39.0" rx="2"/></g>
+      <g class="balken balken--neu"><title>KW 44: 370 gemergte Pull Requests</title><rect x="781.4" y="38.0" width="21.5" height="206.0" rx="2"/></g>
+      <g class="balken balken--neu"><title>KW 45: 85 gemergte Pull Requests</title><rect x="805.9" y="196.7" width="21.5" height="47.3" rx="2"/></g>
+      <g class="balken balken--neu"><title>KW 46: 213 gemergte Pull Requests</title><rect x="830.4" y="125.4" width="21.5" height="118.6" rx="2"/></g>
+      <g class="balken balken--neu"><title>KW 47: 222 gemergte Pull Requests</title><rect x="854.9" y="120.4" width="21.5" height="123.6" rx="2"/></g>
+      <g class="balken balken--neu"><title>KW 48: 150 gemergte Pull Requests</title><rect x="879.5" y="160.5" width="21.5" height="83.5" rx="2"/></g>
+      <g class="balken balken--neu"><title>KW 49: 97 gemergte Pull Requests</title><rect x="904.0" y="190.0" width="21.5" height="54.0" rx="2"/></g>
+      <g class="balken balken--neu"><title>KW 50: 121 gemergte Pull Requests</title><rect x="928.5" y="176.6" width="21.5" height="67.4" rx="2"/></g>
+      <line class="marke-linie" x1="681.9" y1="22" x2="681.9" y2="244"/>
+      <text class="marke-text" x="669.9" y="46" text-anchor="end" lang="de">Umstellung</text>
+      <text class="marke-text" x="669.9" y="46" text-anchor="end" lang="en">Switch</text>
+      <text class="wert" x="792.2" y="28" text-anchor="middle">370</text>
       <text class="achse" x="46" y="264">KW 14</text>
-      <text class="achse" x="950" y="264" text-anchor="end">KW 41</text>
+      <text class="achse" x="694.1" y="264" text-anchor="middle">KW 40</text>
+      <text class="achse" x="950" y="264" text-anchor="end">KW 50</text>
     </svg>
     <figcaption>
-      <span lang="de">Gemergte Pull Requests je Kalenderwoche aus GitHub, vier Entwickler, ein Repository, Stand 09.10.2026. Der Umstieg war am Freitag der KW&nbsp;39 (25.09.); KW&nbsp;41 ist eine Teilwoche.</span>
-      <span lang="en">Merged pull requests per calendar week from GitHub, four developers, one repository, as of 09/10/2026. The switch was on the Friday of week&nbsp;39 (25 September); week&nbsp;41 is a partial week.</span>
+      <span lang="de">Gemergte Pull Requests je Kalenderwoche aus GitHub, vier Entwickler, ein Repository, Stand 11.12.2026. Der Umstieg war am Freitag der KW&nbsp;39 (25.09.).</span>
+      <span lang="en">Merged pull requests per calendar week from GitHub, four developers, one repository, as of 11/12/2026. The switch was on the Friday of week&nbsp;39 (25 September).</span>
     </figcaption>
   </figure>
 
   <details class="alle auf">
     <summary><span lang="de">Alle Kennzahlen</span><span lang="en">All figures</span></summary>
   <table class="tbl">
-    <caption><span lang="de">Vorher und nachher, gemessen am 09.10.2026 · 721 gemergte Pull Requests aus 25,5 Wochen gegen 407 aus 2 Wochen, vier Entwickler</span><span lang="en">Before and after, measured on 09/10/2026 · 721 merged pull requests across 25.5 weeks against 407 across 2 weeks, four developers</span></caption>
+    <caption><span lang="de">Vorher 721 gemergte Pull Requests aus 25,5 Wochen, nachher 1874 aus 11 Wochen, vier Entwickler. Mit * vergleichbar bis 31.10.2026, 977 Pull Requests.</span><span lang="en">Before: 721 merged pull requests across 25.5 weeks; after: 1,874 across 11 weeks, four developers. Marked * comparable up to 31/10/2026, 977 pull requests.</span></caption>
     <thead>
       <tr>
         <th><span lang="de">Gemessen</span><span lang="en">Measure</span></th>
@@ -177,21 +191,23 @@
       </tr>
     </thead>
     <tbody>
-      <tr><td><span lang="de">Pull Requests je Woche</span><span lang="en">Pull requests per week</span></td><td>28,3</td><td class="e">198</td></tr>
-      <tr><td><span lang="de">Median bis zum Merge</span><span lang="en">Median time to merge</span></td><td>1,8 h</td><td class="e">0,8 h</td></tr>
-      <tr><td><span lang="de">Änderungswünsche je PR</span><span lang="en">Change requests per PR</span></td><td>0,43</td><td class="e">0,12</td></tr>
-      <tr><td><span lang="de">Nachbesserungsrunden je PR</span><span lang="en">Rework rounds per PR</span></td><td>0,81</td><td class="e">0,40</td></tr>
-      <tr><td><span lang="de">PR-Größe, Median</span><span lang="en">PR size, median</span></td><td>522</td><td class="e"><span lang="de">578 Zeilen</span><span lang="en">578 lines</span></td></tr>
+      <tr><td><span lang="de">Pull Requests je Woche</span><span lang="en">Pull requests per week</span></td><td>28</td><td class="e">169</td></tr>
+      <tr><td><span lang="de">PR-Größe, Median</span><span lang="en">PR size, median</span></td><td>369</td><td class="e"><span lang="de">512 Zeilen</span><span lang="en">512 lines</span></td></tr>
+      <tr><td><span lang="de">Median bis zum Merge *</span><span lang="en">Median time to merge *</span></td><td><span lang="de">1,8 h</span><span lang="en">1.8 h</span></td><td class="e"><span lang="de">0,7 h</span><span lang="en">0.7 h</span></td></tr>
+      <tr><td><span lang="de">Änderungswünsche je PR *</span><span lang="en">Change requests per PR *</span></td><td><span lang="de">0,43</span><span lang="en">0.43</span></td><td class="e"><span lang="de">0,15</span><span lang="en">0.15</span></td></tr>
+      <tr><td><span lang="de">Nachbesserungsrunden je PR *</span><span lang="en">Rework rounds per PR *</span></td><td><span lang="de">0,63</span><span lang="en">0.63</span></td><td class="e"><span lang="de">0,58</span><span lang="en">0.58</span></td></tr>
     </tbody>
   </table>
   </details>
 
-  <div class="prose" lang="de"><p>Der Durchsatz hat sich versiebenfacht, und die Pull Requests brauchen weniger Korrekturen: 72 % weniger Änderungswünsche und halb so viele Nachbesserungsrunden je Pull Request. Die Gegenprobe ist die Größe der Änderungen. Sie liegt mit 578 Zeilen im Median leicht über den 522 von vorher. Der Durchsatz kommt also nicht daher, dass die Arbeit in mehr Stücke geschnitten wurde.</p></div>
-  <div class="prose" lang="en"><p>Throughput went up sevenfold, and the pull requests need fewer corrections: 72 % fewer change requests and half the rework rounds per pull request. The counter-check is the size of the changes: a median of 578 lines, slightly above the 522 before. So the throughput did not come from slicing the work into smaller pieces.</p></div>
+  <div class="prose" lang="de"><p>Über elf Wochen liegt der Durchsatz beim Sechsfachen. Die Änderungswünsche je Pull Request sind um zwei Drittel zurückgegangen, die Nachbesserungsrunden nur um 8 %. Die Gegenprobe ist die Größe der Änderungen: Im Median sind es 512 Zeilen, vorher 369. Der Durchsatz kommt also nicht daher, dass die Arbeit in mehr Stücke geschnitten wurde.</p></div>
+  <div class="prose" lang="en"><p>Over eleven weeks, throughput is six times what it was. Change requests per pull request are down by two thirds, rework rounds by only 8 %. The counter-check is the size of the changes: a median of 512 lines, against 369 before. So the throughput did not come from slicing the work into smaller pieces.</p></div>
 
   <h2 class="abschnitt"><span lang="de">Was die Zahlen nicht sagen</span><span lang="en">What the figures do not say</span></h2>
-  <div class="prose" lang="de"><p>Zwei Wochen gegen 25 bleiben eine dünne Vergleichsbasis. In die zwei Wochen fiel außerdem ein großes Vorhaben, das einen Teil des Sprungs erklären kann. Die Zahlen hier sind der Stand vom 09.10.2026.</p></div>
-  <div class="prose" lang="en"><p>Two weeks against 25 is still a thin baseline. A large piece of work also fell into those two weeks, which may explain part of the jump. The figures here are as of 9 October 2026.</p></div>
+  <div class="prose" lang="de"><p>Die erste Fassung dieser Seite beruhte auf zwei Wochen. Sie kam auf das Siebenfache und auf halb so viele Nachbesserungsrunden. Beides hat sich über den längeren Zeitraum nicht gehalten. Korrigiert habe ich auch die Größe der Pull Requests vor dem Umstieg: Es waren 369 Zeilen im Median, nicht 522.</p>
+  <p>Pull Requests zählen Änderungen, keine fertigen Funktionen. Mit dem Durchsatz wächst außerdem die Menge, die jemand prüfen, entscheiden und abnehmen muss. Dort liegt inzwischen der Engpass. Die Zahlen hier sind der Stand vom 11.12.2026.</p></div>
+  <div class="prose" lang="en"><p>The first version of this page was based on two weeks. It arrived at seven times the throughput and half the rework rounds. Neither held up over the longer period. I also corrected the size of the pull requests before the switch: the median was 369 lines, not 522.</p>
+  <p>Pull requests count changes, not finished features. With the throughput, the amount that someone has to check, decide and sign off grows as well. That is where the bottleneck is now. The figures here are as of 11 December 2026.</p></div>
 
 </main>
 
@@ -200,9 +216,9 @@
     <a href="index.html"><span lang="de">Startseite</span><span lang="en">Home</span></a> ·
     <a href="datenschutz.html"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a>
   </span>
-  <span><span lang="de">Stand: Oktober 2026</span><span lang="en">Last updated: October 2026</span></span>
+  <span><span lang="de">Stand: Dezember 2026</span><span lang="en">Last updated: December 2026</span></span>
 </footer>
 
-<script src="assets/app.js?v=e7313740" defer></script>
+<script src="assets/app.js?v=5e9741f0" defer></script>
 </body>
 </html>
