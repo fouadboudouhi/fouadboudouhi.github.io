@@ -78,7 +78,7 @@
 html[data-theme="light"] {
   color-scheme: light;
   --bg:        #f6f5f2;
-  --flaeche:   #edece8;
+  --flaeche:   #ffffff;
   --fg:        #141416;
   --mut:       #6a6a71;
   --mut-hell:  #45454b;
@@ -987,3 +987,221 @@ footer.footer, .chart text, .stufe__text, .badge, .projektseite__meta, .projekts
   .projekte > .projekt:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .projekte > .projekt:last-child:nth-child(odd) .projekt__bild { aspect-ratio: 3 / 1; }
 }
+
+/* ==========================================================================
+   Startseite fuer Kunden: Kurzprofil, Leistungen, Vorgehen, kleine Projektkarten.
+   Weniger Terminal-Optik: keine Kommentarzeichen, kein blinkender Cursor.
+   ========================================================================== */
+.marke::before, .engagement::before, .gruppe::before { content: none; }
+.topbar__name::after { content: none; animation: none; }
+
+/* Kurzprofil rechts im Hero (auf dem Handy unter den Knoepfen) */
+.kurzprofil { border: 1px solid var(--hair); border-radius: var(--radius); background: var(--flaeche);
+  padding: 1.1rem 1.25rem; margin-top: var(--sp-6); }
+@media (min-width: 64rem) { .kurzprofil { margin-top: 0; } }
+.kurzprofil__kopf { font-family: var(--f-mono); font-size: .72rem; color: var(--mut); margin: 0 0 .9rem; }
+.kurzprofil dl { display: grid; gap: .6rem; margin: 0; }
+.kurzprofil dl > div { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 1rem; }
+.kurzprofil dt { font-family: var(--f-mono); font-size: .72rem; color: var(--mut); padding-top: .2em; }
+.kurzprofil dd { margin: 0; font-size: .92rem; line-height: 1.4; }
+
+/* Leistungen: Ausgangslage, Was ich mache, Ergebnis */
+.leistung { margin: .9rem 0 0; }
+.leistung dt { font-family: var(--f-mono); font-size: .7rem; color: var(--akzent); margin-top: .85rem; }
+.leistung dt:first-child { margin-top: 0; }
+.leistung dd { margin: .2rem 0 0; font-size: .92rem; line-height: 1.5; }
+.reach__item .projekt__link { margin: 1rem 0 0; font-size: .82rem; }
+
+/* Vorgehen in drei Schritten */
+.schritte { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem; counter-reset: schritt; }
+@media (min-width: 54rem) { .schritte { grid-template-columns: repeat(3, 1fr); gap: 1.25rem; } }
+.schritte li { counter-increment: schritt; border-top: 2px solid var(--akzent); padding-top: .9rem; margin: 0; max-width: none; }
+.schritte li::before { content: counter(schritt, decimal-leading-zero); display: block; margin-bottom: .45rem;
+  font-family: var(--f-mono); font-size: .78rem; color: var(--akzent); }
+.schritte h3 { font-size: 1.05rem; margin: 0 0 .35rem; }
+.schritte p { font-size: .92rem; line-height: 1.5; margin: 0; }
+
+/* Projekte: Gruppen, weitere Projekte klein und ohne Bild */
+#projekte .gruppe { margin: 0 0 var(--sp-4); }
+#projekte .projekte + .gruppe { margin-top: var(--sp-7); }
+@media (min-width: 64rem) { .projekte--klein { grid-template-columns: repeat(3, 1fr); } }
+.projekte--klein .projekt h3 { font-size: .98rem; }
+.projekte--klein .projekt p { font-size: .88rem; }
+
+@media print {
+  .kurzprofil { border: 0; padding: 0; margin-top: 4mm; }
+  .schritte li { border-top-width: 1px; }
+}
+/* Kleine Karten: Links untereinander ohne Trennpunkte, keine Tags */
+.projekte--klein .tags { display: none; }
+.projekte--klein .projekt__link { display: flex; flex-wrap: wrap; gap: .35rem 1.1rem; font-size: 0; }
+.projekte--klein .projekt__link a { font-size: .8rem; }
+@media (max-width: 40rem) { .kurzprofil dl > div { grid-template-columns: 6.25rem minmax(0, 1fr); gap: .75rem; } }
+
+/* KI-Band: dunkel auch im hellen Design, damit der Abschnitt heraussticht.
+   Die Farben gelten nur im Band; der Schatten zieht den Grund auf volle Breite. */
+.band {
+  --bg: #0e1117; --flaeche: #161c27; --fg: #f2f4f8; --mut: #8b94a7; --mut-hell: #b6bdcb;
+  --hair: #232b38; --hair-hell: #313b4b; --akzent: #e3a94a; --glanz: rgba(227, 169, 74, .07);
+  color-scheme: dark; color: var(--fg); background: var(--bg);
+  box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax);
+}
+html:not([data-theme="light"]) .band { --bg: #141a26; --flaeche: #1b2230; --hair: #2a3342; }
+.band .titel, .band h3 { color: var(--fg); }
+.band .vorspann { color: var(--mut-hell); }
+
+.ki { display: grid; gap: 1.25rem; margin-top: var(--sp-6); }
+@media (min-width: 64rem) { .ki { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: stretch; } }
+.ki__haupt { border: 1px solid color-mix(in srgb, var(--akzent) 45%, var(--hair)); border-radius: var(--radius);
+  background: var(--flaeche); padding: 1.3rem 1.35rem; max-width: none; }
+.ki__art { font-family: var(--f-mono); font-size: .74rem; color: var(--akzent); margin: 0 0 .6rem; }
+.ki__haupt h3 { font-size: clamp(1.2rem, 1rem + .8vw, 1.5rem); letter-spacing: -.02em; line-height: 1.2; margin: 0 0 .8rem; }
+.ki__haupt p { font-size: .95rem; line-height: 1.55; }
+.ki__bausteine { list-style: none; margin: 1rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+.ki__bausteine li { margin: 0; padding: .28rem .55rem; border: 1px solid var(--hair-hell); border-radius: 6px;
+  font-family: var(--f-mono); font-size: .74rem; color: var(--mut-hell); }
+.ki__haupt .projekt__link { margin-top: 1.1rem; }
+.ki__bild { display: block; border: 1px solid var(--hair); border-radius: var(--radius); overflow: hidden; background: #151823; }
+.ki__bild img { display: block; width: 100%; height: 100%; object-fit: contain; }
+
+.ki__reihe { display: grid; gap: 1.25rem; margin-top: 1.25rem; }
+@media (min-width: 54rem) { .ki__reihe { grid-template-columns: repeat(2, 1fr); } }
+.ki__karte { border: 1px solid var(--hair); border-radius: var(--radius); background: var(--flaeche); padding: 1.1rem; max-width: none; }
+.ki__zahl { margin: 0; font-size: clamp(2.1rem, 1.5rem + 2vw, 2.9rem); font-weight: 500; letter-spacing: -.04em; line-height: 1; color: var(--akzent); }
+.ki__zahltext { margin: .4rem 0 1rem; font-family: var(--f-mono); font-size: .72rem; color: var(--mut); }
+.ki__karte h3 { font-size: 1.05rem; margin: 0 0 .4rem; }
+.ki__karte p:not(.ki__zahl):not(.ki__zahltext) { font-size: .92rem; line-height: 1.5; }
+
+/* Vorschaubild passend zum Design: dunkel im dunklen, hell im hellen */
+.projekt__bild img.bild--hell { display: none; }
+html[data-theme="light"] .projekt__bild img.bild--hell { display: block; }
+html[data-theme="light"] .projekt__bild img.bild--dunkel { display: none; }
+
+@media print {
+  .band { box-shadow: none; clip-path: none; background: none; color: #111; }
+  .ki__bild { display: none; }
+}
+
+.ki__erklaerung { margin: .9rem 0 0; font-size: .84rem !important; line-height: 1.5; color: var(--mut); }
+.ki__karte .tags, .ki__haupt .tags { margin: .9rem 0 0; }
+.ki__karte .projekt__link { margin-top: .9rem; }
+/* Schlagworte im KI-Band als Chips statt Punktliste */
+.ki__karte .tags { display: flex; flex-wrap: wrap; gap: .35rem; }
+.ki__karte .tags li + li::before { content: none; margin: 0; }
+.ki__karte .tags li { margin: 0; padding: .2rem .45rem; border: 1px solid var(--hair-hell); border-radius: 6px; font-size: .7rem; color: var(--mut-hell); }
+
+/* ==========================================================================
+   Einladender: warme Farben, runde Knoepfe, weniger Monospace.
+   Hell = Elfenbein mit Kupfer und Gruen, das KI-Band tiefgruen.
+   ========================================================================== */
+:root { --gruen: #4fb894; --akzent-weich: rgba(227, 169, 74, .12); --sand: #121722; }
+html[data-theme="light"] {
+  --bg: #fbf8f3; --flaeche: #ffffff; --fg: #1f1c18; --mut: #6e675d; --mut-hell: #463f37;
+  --hair: #ece5d9; --hair-hell: #dcd2c2; --glanz: rgba(214, 130, 50, .06);
+  --akzent: #a4561a; --akzent-weich: #fbe9d6; --gruen: #2f7d68; --sand: #f5eee3;
+}
+
+/* Schrift: Satoshi auch fuer Navigation, Knoepfe und Rubriken */
+.topbar__name, .topbar__nav a, .btn, .marke, .palette-knopf { font-family: var(--f); }
+.topbar__name { font-weight: 500; font-size: 1rem; }
+.marke { font-weight: 500; font-size: .82rem; letter-spacing: .01em; }
+.btn { border-radius: 999px; padding: .72rem 1.3rem; font-size: .92rem; font-weight: 500; }
+.btn--solid { box-shadow: 0 8px 22px -12px color-mix(in srgb, var(--akzent) 70%, transparent); }
+
+/* Hero: im hellen Design warmes Licht statt Raster */
+html.js[data-theme="light"] body::before {
+  background-image: radial-gradient(38rem 26rem at 88% 4%, rgba(240, 170, 90, .26), transparent 70%),
+                    radial-gradient(34rem 24rem at 6% 0%, rgba(47, 125, 104, .10), transparent 72%);
+  background-size: auto; mask-image: none; -webkit-mask-image: none; opacity: 1;
+}
+.hero__foto { box-shadow: 0 0 0 4px var(--bg), 0 0 0 6px color-mix(in srgb, var(--akzent) 55%, transparent); }
+
+/* KI-Band tiefgruen */
+.band, html:not([data-theme="light"]) .band {
+  --bg: #0f2621; --flaeche: #15332d; --fg: #f3efe7; --mut: #9db8ae; --mut-hell: #cddbd5;
+  --hair: #21453d; --hair-hell: #2f5b51; --akzent: #f2b45a; --gruen: #62c9a5; --glanz: rgba(242, 180, 90, .08);
+}
+
+/* Abschnitte mit warmem Grund */
+#vorgehen, #kontakt { box-shadow: 0 0 0 100vmax var(--abschnitt); clip-path: inset(0 -100vmax); background: var(--abschnitt); }
+#vorgehen { --abschnitt: var(--sand); }
+#kontakt { --abschnitt: var(--akzent-weich); }
+main > div.wrap:has(+ #vorgehen), #vorgehen + div.wrap, main > div.wrap:has(+ #kontakt) { display: none; }
+
+/* Leistungen: Icon statt Nummer */
+#arbeit .reach__item::before { content: none; }
+.leistung__icon { display: inline-grid; place-items: center; width: 46px; height: 46px; border-radius: 50%;
+  background: var(--akzent-weich); color: var(--akzent); margin-bottom: .8rem; }
+.leistung__icon svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Vorgehen: die Linie fuellt sich beim Hineinscrollen */
+.schritte li { position: relative; border-top-color: var(--hair-hell); }
+.schritte li::after { content: ""; position: absolute; left: 0; top: -2px; height: 2px; width: 0; background: var(--akzent);
+  transition: width 1.1s var(--ease) .2s; }
+.schritte li.da::after, .schritte li:not(.auf)::after { width: 100%; }
+.schritte li::before { width: 2rem; height: 2rem; border-radius: 50%; display: grid !important; place-items: center;
+  background: var(--akzent-weich); color: var(--akzent); font-weight: 500; }
+
+/* ------------------------------------------------- Erklaer-Animationen */
+.ki__bild { padding: 1rem; background: var(--flaeche); display: flex; flex-direction: column; justify-content: center; }
+.erklaer { margin: 0; position: relative; }
+.ki__karte .erklaer { margin-top: 1.1rem; padding-top: 1rem; border-top: 1px solid var(--hair); }
+.erklaer svg { display: block; width: 100%; height: auto; overflow: visible; }
+.erklaer .rahmen { fill: none; stroke: var(--hair-hell); stroke-dasharray: 4 6; }
+.erklaer .rahmen-text { font-family: var(--f-mono); font-size: 10px; letter-spacing: .16em; fill: var(--mut); }
+.erklaer .spur { fill: none; stroke: var(--hair-hell); stroke-width: 1.5; stroke-dasharray: 2 5; }
+.erklaer .leitung { fill: none; stroke: var(--hair-hell); stroke-width: 1.2; }
+.erklaer .weg { fill: none; stroke: none; }
+.erklaer .knoten rect { fill: var(--bg); stroke: var(--hair-hell); stroke-width: 1.2; transition: fill .45s var(--ease), stroke .45s var(--ease); }
+.erklaer .knoten .t { font-family: var(--f); font-weight: 500; font-size: 15px; fill: var(--fg); }
+.erklaer .knoten .u { font-family: var(--f-mono); font-size: 10.5px; fill: var(--mut); }
+.erklaer .knoten.war rect { stroke: color-mix(in srgb, var(--akzent) 50%, var(--hair-hell)); }
+.erklaer .knoten.aktiv rect { stroke: var(--akzent); stroke-width: 2; fill: color-mix(in srgb, var(--akzent) 18%, var(--bg)); }
+.erklaer .knoten.mensch rect { stroke: color-mix(in srgb, var(--gruen) 60%, var(--hair-hell)); }
+.erklaer .knoten.mensch.aktiv rect { stroke: var(--gruen); fill: color-mix(in srgb, var(--gruen) 20%, var(--bg)); }
+.erklaer .haken { opacity: 0; transition: opacity .35s var(--ease); }
+.erklaer .haken circle { fill: var(--gruen); }
+.erklaer .haken path { fill: none; stroke: var(--bg); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.erklaer:not(.laeuft) .haken, .erklaer .knoten.mensch.aktiv .haken, .erklaer .knoten.mensch.war .haken { opacity: 1; }
+.erklaer .modell rect { stroke-dasharray: 5 4; }
+.erklaer .modell.aktiv rect { animation: denkt 1.3s ease-in-out infinite; }
+@keyframes denkt { 50% { stroke-width: 3.2; fill: color-mix(in srgb, var(--akzent) 30%, var(--bg)); } }
+.erklaer .befund.aktiv rect { stroke: #e0705a; fill: color-mix(in srgb, #e0705a 18%, var(--bg)); }
+.erklaer__punkt { fill: var(--akzent); stroke: var(--flaeche); stroke-width: 2.5; opacity: 0; }
+.erklaer.laeuft .erklaer__punkt { opacity: 1; filter: drop-shadow(0 0 6px color-mix(in srgb, var(--akzent) 70%, transparent)); }
+/* RAG: die Doku-Stuecke werden durchsucht, die Treffer leuchten */
+.erklaer .stuecke rect.stueck, .erklaer .stuecke.aktiv rect.stueck { fill: var(--hair-hell); stroke: none; transition: fill .35s, opacity .35s; }
+.erklaer[data-schritt="2"] .stuecke rect.stueck { animation: sucht 1.2s ease-in-out infinite; }
+@keyframes sucht { 0%, 100% { fill: var(--hair-hell); } 45% { fill: var(--mut-hell); } }
+.erklaer[data-schritt="3"] .stuecke rect.stueck:not(.treffer), .erklaer[data-schritt="4"] .stuecke rect.stueck:not(.treffer) { opacity: .3; }
+.erklaer[data-schritt="3"] .stuecke rect.stueck.treffer, .erklaer[data-schritt="4"] .stuecke rect.stueck.treffer, .erklaer:not(.laeuft) .stuecke rect.stueck.treffer { fill: var(--akzent); }
+.erklaer .stuecke .u { font-family: var(--f-mono); font-size: 10.5px; fill: var(--mut); }
+/* Text unter dem Schaubild */
+.erklaer__text { display: none; min-height: 3.2em; margin: .9rem 0 0; font-size: .95rem; line-height: 1.5; color: var(--mut-hell); }
+.erklaer__text b, .erklaer__schritte b { color: var(--fg); font-weight: 500; }
+.erklaer.laeuft .erklaer__text { display: block; }
+.erklaer__punkte { display: none; gap: .3rem; margin-top: .55rem; }
+.erklaer.laeuft .erklaer__punkte { display: flex; }
+.erklaer__punkte button { width: 26px; height: 18px; padding: 0; border: 0; background: none; cursor: pointer; }
+.erklaer__punkte button::before { content: ""; display: block; height: 5px; border-radius: 3px; background: var(--hair-hell); transition: background .3s; }
+.erklaer__punkte button[aria-current="step"]::before { background: var(--akzent); }
+.erklaer__schritte { margin: .9rem 0 0; padding-left: 1.2rem; font-size: .88rem; line-height: 1.5; color: var(--mut-hell); }
+.erklaer__schritte li { margin: 0 0 .35rem; }
+.erklaer.laeuft .erklaer__schritte { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+/* Pipeline in der Prozesskarte */
+.ki__pipe { margin-top: 1.1rem; }
+.ki__pipe .pipe { background: var(--bg); }
+@media print { .erklaer svg, .erklaer__punkte, .erklaer__text, .ki__pipe { display: none !important; } .erklaer__schritte { position: static !important; width: auto !important; height: auto !important; clip: auto !important; white-space: normal !important; } }
+
+.erklaer.laeuft .erklaer__punkt { transition: opacity .3s var(--ease); }
+.erklaer.laeuft .erklaer__punkt.drin { opacity: 0; }
+.erklaer .knoten .nr { font-family: var(--f-mono); font-size: 10px; fill: var(--mut); }
+.erklaer .knoten.aktiv .nr { fill: var(--akzent); }
+/* Kleine Projektkarten: Links ohne Trennpunkte, letzte Karte nicht ueber volle Breite */
+.projekte--klein .projekt p.projekt__link { font-size: 0; }
+.projekte--klein > .projekt:last-child:nth-child(odd) { grid-column: auto; }
+/* Plugin-Karte: Inhalt der beiden Plugins */
+.ki__inhalt { margin: 1rem 0 0; display: grid; gap: .75rem; }
+.ki__inhalt div { border-left: 2px solid var(--akzent); padding-left: .8rem; }
+.ki__inhalt dt { font-family: var(--f-mono); font-size: .72rem; color: var(--akzent); margin: 0 0 .15rem; }
+.ki__inhalt dd { margin: 0; font-size: .9rem; line-height: 1.5; color: var(--mut-hell); }

@@ -52,7 +52,7 @@
   function zwei(d, e) { return '<span lang="de">' + d + '</span><span lang="en">' + e + '</span>'; }
 
   /* --------------------------------------------------------- Hell/Dunkel */
-  // Standard ist dunkel. Das Kopf-Skript setzt data-theme vor dem ersten
+  // Standard ist hell. Das Kopf-Skript setzt data-theme vor dem ersten
   // Zeichnen aus dem Speicher; hier kommen nur Schalter und Merken dazu.
 
   var THEMA = "fb-theme";
@@ -98,7 +98,7 @@
       '<div class="pipe__kopf"><b>' + t("agentische Pipeline", "agentic pipeline") + '</b><span>' + t("simuliert", "simulated") + '</span></div>' +
       '<div class="pipe__stufen">' + STUFEN.map(function (s) { return '<div class="pipe__stufe"><span class="pipe__dot"></span>' + t(s[0], s[1]) + '</div>'; }).join("") + '</div>' +
       '<div class="pipe__bahn"></div><div class="pipe__log"></div>' +
-      '<div class="pipe__fuss">' + t("Schema aus Projekt 01, Zahlen erfunden", "Schematic from project 01, numbers made up") +
+      '<div class="pipe__fuss">' + t("Schema aus dem Entwicklungsprozess, Zahlen erfunden", "Schematic from the development process, numbers made up") +
       (sparsam ? "" : ' · <b>' + t("Klick wirft ein Ticket ein", "click to add a ticket") + '</b>') + '</div></div>';
     var bahn = pipeWurzel.querySelector(".pipe__bahn"), log = pipeWurzel.querySelector(".pipe__log"),
         stufen = pipeWurzel.querySelectorAll(".pipe__stufe"), nr = 400 + Math.floor(Math.random() * 90), zeilen = [];
@@ -136,7 +136,7 @@
       var id = "#" + (nr++), el = document.createElement("div"), rueck = Math.random() < (vonHand ? 0.4 : 0.28);
       el.className = "pipe__ticket" + (vonHand ? " hand" : ""); el.dataset.spur = freieSpur(); el.innerHTML = "<span>" + id + "</span>"; bahn.appendChild(el); setze(el, 0);
       if (vonHand) melde(id + " → " + t("eingeworfen", "added"));
-      // Sechs Stufen wie in Projekt 01; gut jedes vierte Ticket geht aus dem Review zurueck in die Umsetzung.
+      // Sechs Stufen wie im Entwicklungsprozess; gut jedes vierte Ticket geht aus dem Review zurueck in die Umsetzung.
       var plan = rueck ? [0, 1, 2, 3, 2, 3, 4, 5] : [0, 1, 2, 3, 4, 5], k = 0;
       function schritt() {
         var i = plan[k], text;
@@ -169,9 +169,10 @@
     var aufIndex = /(^|\/)(index\.html)?$/.test(location.pathname);
     var basis = aufIndex ? "" : "index.html";
     var EINTRAEGE = [
-      ["Schwerpunkte", "Focus", basis + "#arbeit", "01"], ["Werdegang", "Career", basis + "#werdegang", "02"],
-      ["Fähigkeiten", "Skills", basis + "#faehigkeiten", "03"], ["Projekte", "Projects", basis + "#projekte", "04"],
-      ["Kontakt", "Contact", basis + "#kontakt", "05"],
+      ["Agentic AI · KI-Agenten", "Agentic AI · AI agents", basis + "#ki", "01"], ["Leistungen", "Services", basis + "#arbeit", "02"],
+      ["Projekte", "Projects", basis + "#projekte", "03"], ["Vorgehen", "Approach", basis + "#vorgehen", "04"],
+      ["Werdegang", "Career", basis + "#werdegang", "05"], ["Werkzeuge", "Tools", basis + "#faehigkeiten", "06"],
+      ["Kontakt", "Contact", basis + "#kontakt", "07"],
       ["Agentischer Entwicklungsprozess im Team", "Agentic development process", "agentische-entwicklung.html", zwei("Projekt", "Project")],
       ["KI-Agent für die Testautomatisierung", "AI agent for test automation", "ki-agent.html", zwei("Projekt", "Project")],
       ["KI-QA-Team für Web-Anwendungen", "AI QA team for web applications", "ki-qa-team.html", zwei("Projekt", "Project")],
@@ -273,6 +274,68 @@
   // Beim Drucken soll die vollständige Tabelle mit aufs Papier.
   window.addEventListener("beforeprint", function () {
     document.querySelectorAll("details").forEach(function (d) { d.open = true; });
+  });
+
+  /* ------------------------------------------------ Erklaer-Animationen */
+  // Ein Punkt laeuft durch ein Schaubild; jeder Schritt hebt einen Teil hervor
+  // und zeigt darunter einen Satz. Die Schritte stehen als Liste im HTML: ohne JS
+  // und bei reduzierter Bewegung bleibt genau diese Liste sichtbar.
+  document.querySelectorAll("[data-erklaer]").forEach(function (fig) {
+    var schritte = fig.querySelectorAll(".erklaer__schritte > li"),
+        text = fig.querySelector(".erklaer__text"),
+        punkt = fig.querySelector(".erklaer__punkt"),
+        knoten = fig.querySelectorAll(".knoten"),
+        leiste = document.createElement("div"), i = -1, uhr = null, sichtbar = false, wartet = false;
+    if (!schritte.length || !text || sparsam) return;
+    fig.classList.add("laeuft");
+    leiste.className = "erklaer__punkte";
+    schritte.forEach(function (s, k) {
+      var b = document.createElement("button");
+      b.type = "button"; b.setAttribute("aria-label", (root.getAttribute("data-lang") === "en" ? "Step " : "Schritt ") + (k + 1));
+      b.addEventListener("click", function () { zeige(k, true); });
+      leiste.appendChild(b);
+    });
+    text.parentNode.insertBefore(leiste, text.nextSibling);
+    function fahre(weg) {
+      if (!weg || !punkt) return;
+      var laenge = weg.getTotalLength(), t0 = null, dauer = 850;
+      punkt.classList.remove("drin");
+      function bild(t) {
+        if (!t0) t0 = t;
+        var p = Math.min((t - t0) / dauer, 1), e = p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2,
+            pt = weg.getPointAtLength(laenge * e);
+        punkt.setAttribute("cx", pt.x); punkt.setAttribute("cy", pt.y);
+        if (p < 1) requestAnimationFrame(bild); else punkt.classList.add("drin");
+      }
+      requestAnimationFrame(bild);
+    }
+    function zeige(k, vonHand) {
+      window.clearTimeout(uhr);
+      i = k;
+      var s = schritte[k], dabei = (s.dataset.knoten || "").split(" ");
+      fig.dataset.schritt = k + 1;
+      knoten.forEach(function (n) {
+        if (k === 0) n.classList.remove("war");
+        var an = dabei.indexOf(n.dataset.k) >= 0;
+        if (n.classList.contains("aktiv") && !an) n.classList.add("war");
+        n.classList.toggle("aktiv", an);
+      });
+      text.innerHTML = s.innerHTML;
+      leiste.querySelectorAll("button").forEach(function (b, j) { if (j === k) b.setAttribute("aria-current", "step"); else b.removeAttribute("aria-current"); });
+      fahre(fig.querySelector('[data-w="' + s.dataset.weg + '"]'));
+      uhr = window.setTimeout(weiter, 3400 + (vonHand ? 4000 : 0));
+    }
+    function weiter() {
+      if (!sichtbar) { wartet = true; return; }
+      zeige((i + 1) % schritte.length);
+    }
+    // Startet erst, wenn das Schaubild zu sehen ist, und wartet ausserhalb.
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (e) {
+        sichtbar = e[0].isIntersecting;
+        if (sichtbar && (i < 0 || wartet)) { wartet = false; zeige(i < 0 ? 0 : (i + 1) % schritte.length); }
+      }, { threshold: 0.3 }).observe(fig);
+    } else { sichtbar = true; zeige(0); }
   });
 
   /* ------------------------------------------------------------ Bewegung */
