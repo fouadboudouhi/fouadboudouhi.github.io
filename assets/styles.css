@@ -723,6 +723,26 @@ footer.footer, .chart text, .stufe__text, .badge, .projektseite__meta, .projekts
 @media (min-width: 64rem) {
   .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 24rem); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
 }
+
+/* Hero: Foto links neben Rubrik und Name; auf dem Handy steht die Rubrik darueber */
+.hero__kopf {
+  display: grid; grid-template-columns: auto minmax(0, 1fr);
+  grid-template-areas: "marke marke" "foto titel";
+  column-gap: 1rem; align-items: center; margin-bottom: var(--sp-5);
+}
+.hero__kopf .marke { grid-area: marke; margin-bottom: var(--sp-4); }
+.hero__kopf .hero__titel { grid-area: titel; margin: 0; }
+.hero__foto {
+  grid-area: foto; width: 5.5rem; height: 5.5rem; border-radius: 50%; object-fit: cover;
+  background: var(--flaeche); box-shadow: 0 0 0 1px var(--hair-hell);
+}
+@media (min-width: 40rem) {
+  .hero__kopf { grid-template-areas: "foto marke" "foto titel"; grid-template-rows: auto auto; align-content: center; column-gap: clamp(1.25rem, 2.5vw, 2rem); }
+  .hero__kopf .marke { align-self: end; margin-bottom: var(--sp-2); }
+  .hero__kopf .hero__titel { align-self: start; }
+  .hero__foto { width: clamp(7rem, 4rem + 6vw, 9.5rem); height: clamp(7rem, 4rem + 6vw, 9.5rem); }
+}
+@media print { .hero__foto { width: 24mm; height: 24mm; box-shadow: none; } }
 .btn { border-radius: 6px; padding: .65rem 1rem; font-family: var(--f-mono); font-size: .82rem; }
 
 
