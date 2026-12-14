@@ -94,5 +94,4 @@ sonst sind sie veraltet.
 
 Texte, Fotos und Bilder: alle Rechte vorbehalten. Der Code (HTML-Gerüst, `styles.css`,
 `app.js`) steht unter der MIT-Lizenz. Die Schriften Red Hat Display und Red Hat Text
-stehen unter der SIL Open Font License 1.1, die Schrift Satoshi gehört der Indian Type
-Foundry (ITF Free Font License). Details in [`LICENSE`](LICENSE).
+stehen unter der SIL Open Font License 1.1. Details in [`LICENSE`](LICENSE).
