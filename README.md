@@ -54,10 +54,13 @@ Tabellen und Fotos stehen in weißen Karten.
 `<span lang="en">`, das CSS blendet die jeweils andere aus (`data-lang` auf `<html>`,
 gemerkt unter `fb-lang`).
 
-**Bewegung:** Nur das Schaubild zum Agenten-Harness bewegt sich. Acht Stationen stehen in
-einer Reihe, der aktive Schritt wandert weiter und zeigt darunter einen Satz; es lässt
-sich anhalten. Ohne JavaScript und bei `prefers-reduced-motion` stehen alle acht Schritte
-als Liste da. Sonst gibt es nur Hover-Zustände.
+**Bewegung:** Nur das Schaubild zum Agenten-Harness bewegt sich. Ab 1024 Pixel Breite
+zeigt es drei Ebenen übereinander: Mensch, Agent, Werkzeuge und Prüfung. Die acht Schritte
+stehen als Schilder darauf, ein Punkt wandert den Weg entlang und zieht eine gelbe Spur,
+daneben stehen Name und Satz des aktiven Schritts. Es lässt sich anhalten, ein Klick auf
+ein Schild springt dorthin. Auf schmaleren Schirmen, ohne JavaScript und bei
+`prefers-reduced-motion` stehen alle acht Schritte als Liste da. Sonst gibt es nur
+Hover-Zustände.
 
 ## Aufbau
 
