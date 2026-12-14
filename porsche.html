@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Porsche 911 Targa auf Elektroantrieb — Fouad Boudouhi</title>
 <meta name="description" content="Ein Porsche 911 Targa ohne Motor, umgebaut auf Elektroantrieb. Sieben Batteriemodule aus einem zerlegten Tesla, 175 Volt, rund 37 kWh.">
-<meta name="color-scheme" content="dark light">
-<meta name="theme-color" content="#0e1117">
+<meta name="theme-color" content="#2a55c9">
 <!-- Vorschau beim Teilen -->
 <link rel="canonical" href="https://fouad-boudouhi.de/porsche.html">
 <meta property="og:type" content="article">
@@ -20,52 +19,70 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Porsche 911 Targa auf Elektroantrieb — Fouad Boudouhi">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0b0c'/%3E%3Ctext x='16' y='22' font-family='system-ui,sans-serif' font-weight='500' font-size='15' fill='%23f4f2ee' text-anchor='middle'%3EFB%3C/text%3E%3C/svg%3E">
-<script>(function(d){d.classList.add("js");try{if(localStorage.getItem("fb-theme")!=="dark"){d.setAttribute("data-theme","light");var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content","#f6f5f2")}var l=localStorage.getItem("fb-lang")||(navigator.language||"de").slice(0,2);l=l==="en"?"en":"de";d.setAttribute("lang",l);d.setAttribute("data-lang",l)}catch(e){}})(document.documentElement)</script>
-<link rel="preload" href="assets/fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/satoshi-500.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/styles.css?v=c4b2bd9b">
+<script>
+(function () {
+  var d = document.documentElement, lang;
+  try { lang = localStorage.getItem('fb-lang'); } catch (e) {}
+  if (lang !== 'de' && lang !== 'en') {
+    lang = ((navigator.language || 'de').slice(0, 2).toLowerCase() === 'en') ? 'en' : 'de';
+  }
+  d.lang = lang; d.setAttribute('data-lang', lang);
+  d.classList.add('js');
+})();
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232450c4'/%3E%3Crect x='8' y='20' width='16' height='4' rx='2' fill='%23ffc247'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/red-hat-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/red-hat-text-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/styles.css?v=ca033ed0">
 </head>
 <body>
+<a class="skip" href="#main"><span lang="de">Zum Inhalt springen</span><span lang="en">Skip to content</span></a>
 
-<div id="schein"></div>
-
-<a class="skip-link" href="#main"><span lang="de">Zum Inhalt springen</span><span lang="en">Skip to content</span></a>
-
-<header class="topbar" id="kopf">
-  <div class="wrap topbar__inner">
-    <a class="topbar__name" href="index.html">Fouad Boudouhi</a>
-    <nav class="topbar__nav" aria-label="Hauptnavigation">
-      <a href="index.html#projekte"><span lang="de">Alle Projekte</span><span lang="en">All projects</span></a>
-      <span class="langswitch" role="group" aria-label="Sprache / Language">
-        <button type="button" data-set-lang="de" aria-pressed="true">DE</button>
-        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
-      </span>
-      <button type="button" class="themeswitch" data-toggle-theme aria-pressed="false" aria-label="Hell / Dunkel umschalten · Light / dark" title="Hell / Dunkel">
-        <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6.4" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 1.6a6.4 6.4 0 0 1 0 12.8z" fill="currentColor"/></svg>
-      </button>
+<header class="bar" id="kopf">
+  <div class="wrap bar-in">
+    <a class="brand" href="index.html">Fouad Boudouhi</a>
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav-links" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <span class="lbl"><span lang="de">Menü</span><span lang="en">Menu</span></span>
+    </button>
+    <nav class="nav" id="nav-links" aria-label="Abschnitte">
+      <a href="index.html#ki"><span lang="de">KI-Agenten</span><span lang="en">AI agents</span></a>
+      <a href="index.html#arbeit"><span lang="de">Leistungen</span><span lang="en">Services</span></a>
+      <a href="index.html#projekte"><span lang="de">Projekte</span><span lang="en">Projects</span></a>
+      <a href="index.html#werdegang"><span lang="de">Werdegang</span><span lang="en">Career</span></a>
+      <a href="index.html#faehigkeiten"><span lang="de">Werkzeuge</span><span lang="en">Tools</span></a>
+      <a href="index.html#kontakt"><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
     </nav>
+    <div class="tools">
+      <span class="lang-sw" role="group" aria-label="Sprache / Language">
+        <button type="button" data-set-lang="de">DE</button>
+        <button type="button" data-set-lang="en">EN</button>
+      </span>
+    </div>
   </div>
 </header>
 
-<main id="main" class="wrap projektseite">
-
-  <a class="back" href="index.html#projekte">&larr; <span lang="de">zurück zur Startseite</span><span lang="en">back to the home page</span></a>
-
-  <h1><span lang="de">Porsche 911 Targa auf Elektroantrieb</span><span lang="en">Porsche 911 Targa converted to electric</span></h1>
-  <p class="projektseite__unter">
+<main id="main" class="projektseite">
+  <div class="band seitenkopf seitenkopf--karte">
+   <div class="wrap">
+    <a class="back" href="index.html#projekte"><svg class="pfeil-zurueck" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11 6l-6 6 6 6"/></svg> <span lang="de">zurück zur Startseite</span><span lang="en">back to the home page</span></a>
+    <p class="rubrik"><span lang="de">Projekt</span><span lang="en">Project</span></p>
+    <h1><span lang="de">Porsche 911 Targa auf Elektroantrieb</span><span lang="en">Porsche 911 Targa converted to electric</span></h1>
+    <p class="projektseite__unter">
     <span lang="de">Ein Wagen ohne Motor, ein zerlegter Tesla und zwei Jahre Werkstatt.</span>
     <span lang="en">A car without an engine, a dismantled Tesla, and two years in a workshop.</span>
   </p>
-
-  <p class="projektseite__meta">
+    <p class="projektseite__meta">
     <span>2017 – 2019</span>
     <span><span lang="de">Baujahr 1981</span><span lang="en">Built 1981</span></span>
     <span>CAD</span>
     <span><span lang="de">Batteriesysteme</span><span lang="en">Battery systems</span></span>
     <span><span lang="de">Prototypenbau</span><span lang="en">Prototyping</span></span>
   </p>
+   </div>
+  </div>
 
+  <div class="wrap seiteninhalt">
   <dl class="kennzahlen">
     <div>
       <dt><span lang="de">Batterie</span><span lang="en">Battery pack</span></dt>
@@ -84,6 +101,14 @@
       <dd><span lang="de">zwei Jahre, eigene Werkstatt</span><span lang="en">two years, our own workshop</span></dd>
     </div>
   </dl>
+  
+
+  
+  
+
+  
+
+  
 
   <div class="prose" lang="de"><p>Am Anfang stand ein schwarzer Porsche 911 Targa von 1981 ohne Motor. Zusammen mit Marc Zemelka und seinem Vater habe ich ihn ab 2017 auf Elektroantrieb umgebaut, in einer kleinen Werkstatt in Darmstadt, die wir unter dem Namen Z-Motors betrieben haben. Ich habe damals Mechatronik studiert, und das hier war der Teil des Studiums, der nicht im Hörsaal stattfand. Vor dem ersten Handgriff lagen Monate, in denen wir gerechnet, gezeichnet und wieder verworfen haben.</p></div>
   <div class="prose" lang="en"><p>It started with a black 1981 Porsche 911 Targa with no engine. From 2017 onwards I converted it to electric drive together with Marc Zemelka and his father, in a small workshop in Darmstadt that we ran under the name Z-Motors. I was studying mechatronics at the time, and this was the part of the degree that did not happen in a lecture hall. Before the first bolt was turned, months went into calculating, drawing and discarding.</p></div>
@@ -128,16 +153,23 @@
   <div class="prose" lang="de"><p>Innen sieht man dem Wagen den Umbau kaum an. Getriebe, Schalthebel und Konsole sind original geblieben, man schaltet also weiter von Hand. Am Ende wog der fertige Wagen rund 50 Kilogramm mehr als vorher — bei einem Umbau dieser Art eine Zahl, auf die man stolz sein darf. Und er fährt sich immer noch wie ein 911, nur leise.</p></div>
   <div class="prose" lang="en"><p>From the inside you barely notice the conversion. Transmission, gear lever and console stayed original, so you still shift by hand. The finished car ended up about 50 kilograms heavier than before — for a conversion like this, a number worth being proud of. And it still drives like a 911, only quietly.</p></div>
 
+  <p class="zurueck-unten"><a class="btn btn-umriss" href="index.html#projekte"><svg class="pfeil-zurueck" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11 6l-6 6 6 6"/></svg> <span lang="de">zurück zur Startseite</span><span lang="en">back to the home page</span></a></p>
+  </div>
 </main>
 
-<footer class="wrap footer">
-  <span>&copy; 2026 Fouad Boudouhi ·
-    <a href="index.html"><span lang="de">Startseite</span><span lang="en">Home</span></a> ·
-    <a href="datenschutz.html"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a>
-  </span>
-  <span><span lang="de">Stand: Oktober 2026</span><span lang="en">Last updated: October 2026</span></span>
+<footer class="fuss">
+  <div class="wrap fuss-in">
+    <div>
+      <p class="fuss-name">Fouad Boudouhi</p>
+      <p><span lang="de">Berater für Softwaretesting · Agentic AI</span><span lang="en">Software testing consultant · Agentic AI</span></p>
+    </div>
+    <div class="fuss-rechts">
+      <p>&copy; 2026 Fouad Boudouhi · <a href="datenschutz.html"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a></p>
+      <p><span lang="de">Stand: Dezember 2026</span><span lang="en">Last updated: December 2026</span></p>
+    </div>
+  </div>
 </footer>
 
-<script src="assets/app.js?v=fa41341f" defer></script>
+<script src="assets/app.js?v=d87afff6" defer></script>
 </body>
 </html>

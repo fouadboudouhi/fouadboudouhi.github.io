@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KI-QA-Team für Web-Anwendungen — Fouad Boudouhi</title>
 <meta name="description" content="Ein QA-Team aus KI-Agenten: sieben Rollen vom Testmanagement bis zur Automatisierung testen eine Web-Anwendung von außen. Jeder Befund mit Beleg, zu jedem Fehler ein Regressionstest.">
-<meta name="color-scheme" content="dark light">
-<meta name="theme-color" content="#0e1117">
+<meta name="theme-color" content="#2a55c9">
 <!-- Vorschau beim Teilen -->
 <link rel="canonical" href="https://fouad-boudouhi.de/ki-qa-team.html">
 <meta property="og:type" content="article">
@@ -20,51 +19,69 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="KI-QA-Team für Web-Anwendungen — Fouad Boudouhi">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0b0c'/%3E%3Ctext x='16' y='22' font-family='system-ui,sans-serif' font-weight='500' font-size='15' fill='%23f4f2ee' text-anchor='middle'%3EFB%3C/text%3E%3C/svg%3E">
-<script>(function(d){d.classList.add("js");try{if(localStorage.getItem("fb-theme")!=="dark"){d.setAttribute("data-theme","light");var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content","#f6f5f2")}var l=localStorage.getItem("fb-lang")||(navigator.language||"de").slice(0,2);l=l==="en"?"en":"de";d.setAttribute("lang",l);d.setAttribute("data-lang",l)}catch(e){}})(document.documentElement)</script>
-<link rel="preload" href="assets/fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/satoshi-500.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/styles.css?v=c4b2bd9b">
+<script>
+(function () {
+  var d = document.documentElement, lang;
+  try { lang = localStorage.getItem('fb-lang'); } catch (e) {}
+  if (lang !== 'de' && lang !== 'en') {
+    lang = ((navigator.language || 'de').slice(0, 2).toLowerCase() === 'en') ? 'en' : 'de';
+  }
+  d.lang = lang; d.setAttribute('data-lang', lang);
+  d.classList.add('js');
+})();
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232450c4'/%3E%3Crect x='8' y='20' width='16' height='4' rx='2' fill='%23ffc247'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/red-hat-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/red-hat-text-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/styles.css?v=ca033ed0">
 </head>
 <body>
+<a class="skip" href="#main"><span lang="de">Zum Inhalt springen</span><span lang="en">Skip to content</span></a>
 
-<div id="schein"></div>
-
-<a class="skip-link" href="#main"><span lang="de">Zum Inhalt springen</span><span lang="en">Skip to content</span></a>
-
-<header class="topbar" id="kopf">
-  <div class="wrap topbar__inner">
-    <a class="topbar__name" href="index.html">Fouad Boudouhi</a>
-    <nav class="topbar__nav" aria-label="Hauptnavigation">
-      <a href="index.html#projekte"><span lang="de">Alle Projekte</span><span lang="en">All projects</span></a>
-      <span class="langswitch" role="group" aria-label="Sprache / Language">
-        <button type="button" data-set-lang="de" aria-pressed="true">DE</button>
-        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
-      </span>
-      <button type="button" class="themeswitch" data-toggle-theme aria-pressed="false" aria-label="Hell / Dunkel umschalten · Light / dark" title="Hell / Dunkel">
-        <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6.4" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 1.6a6.4 6.4 0 0 1 0 12.8z" fill="currentColor"/></svg>
-      </button>
+<header class="bar" id="kopf">
+  <div class="wrap bar-in">
+    <a class="brand" href="index.html">Fouad Boudouhi</a>
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav-links" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <span class="lbl"><span lang="de">Menü</span><span lang="en">Menu</span></span>
+    </button>
+    <nav class="nav" id="nav-links" aria-label="Abschnitte">
+      <a href="index.html#ki"><span lang="de">KI-Agenten</span><span lang="en">AI agents</span></a>
+      <a href="index.html#arbeit"><span lang="de">Leistungen</span><span lang="en">Services</span></a>
+      <a href="index.html#projekte"><span lang="de">Projekte</span><span lang="en">Projects</span></a>
+      <a href="index.html#werdegang"><span lang="de">Werdegang</span><span lang="en">Career</span></a>
+      <a href="index.html#faehigkeiten"><span lang="de">Werkzeuge</span><span lang="en">Tools</span></a>
+      <a href="index.html#kontakt"><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
     </nav>
+    <div class="tools">
+      <span class="lang-sw" role="group" aria-label="Sprache / Language">
+        <button type="button" data-set-lang="de">DE</button>
+        <button type="button" data-set-lang="en">EN</button>
+      </span>
+    </div>
   </div>
 </header>
 
-<main id="main" class="wrap projektseite">
-
-  <a class="back" href="index.html#projekte">&larr; <span lang="de">zurück zur Startseite</span><span lang="en">back to the home page</span></a>
-
-  <h1><span lang="de">KI-QA-Team für Web-Anwendungen</span><span lang="en">An AI QA team for web applications</span></h1>
-  <p class="projektseite__unter">
+<main id="main" class="projektseite">
+  <div class="band seitenkopf seitenkopf--karte">
+   <div class="wrap">
+    <a class="back" href="index.html#projekte"><svg class="pfeil-zurueck" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11 6l-6 6 6 6"/></svg> <span lang="de">zurück zur Startseite</span><span lang="en">back to the home page</span></a>
+    <p class="rubrik"><span lang="de">Projekt</span><span lang="en">Project</span></p>
+    <h1><span lang="de">KI-QA-Team für Web-Anwendungen</span><span lang="en">An AI QA team for web applications</span></h1>
+    <p class="projektseite__unter">
     <span lang="de">Agenten in Testrollen prüfen eine Anwendung von außen und belegen jeden Befund.</span>
     <span lang="en">Agents in testing roles check an application from the outside and back every finding with evidence.</span>
   </p>
-
-  <p class="projektseite__meta">
+    <p class="projektseite__meta">
     <span>2026</span>
     <span>SPIRIT-TESTING</span>
     <span><span lang="de">KI-Agenten</span><span lang="en">AI agents</span></span>
     <span><span lang="de">Testmanagement</span><span lang="en">Test management</span></span>
   </p>
+   </div>
+  </div>
 
+  <div class="wrap seiteninhalt">
   <dl class="kennzahlen">
     <div>
       <dt><span lang="de">Meine Rolle</span><span lang="en">My role</span></dt>
@@ -83,12 +100,20 @@
       <dd><span lang="de">an zwei Produkten im eigenen Haus</span><span lang="en">on two in-house products</span></dd>
     </div>
   </dl>
+  
+
+  
+  
+
+  
+
+  
 
   <h2 class="abschnitt"><span lang="de">Die Idee</span><span lang="en">The idea</span></h2>
   <div class="prose" lang="de"><p>Das Team testet eine Web-Anwendung mit derselben Aufteilung, die ein QA-Team aus Menschen auch hat: Jemand plant, jemand versteht die Fachlogik, jemand stellt sie infrage, mehrere testen, und jemand sichtet, was gefunden wurde. Jede Rolle ist ein eigener Agent. Die Tester haben dazu einen eigenen Browser und ein eigenes Konto mit den Rechten, die ein Nutzer in dieser Rolle hat.</p></div>
   <div class="prose" lang="en"><p>The team tests a web application with the same division of work a human QA team has: someone plans, someone understands the domain logic, someone questions it, several people test, and someone reviews what was found. Each role is an agent of its own. The testers also have their own browser and their own account with the permissions a user in that role would have.</p></div>
 
-  <table class="tbl tbl--text">
+  <div class="tabelle"><table class="tbl tbl--text">
     <thead>
       <tr><th><span lang="de">Rolle</span><span lang="en">Role</span></th><th><span lang="de">Aufgabe</span><span lang="en">Task</span></th></tr>
     </thead>
@@ -101,10 +126,10 @@
       <tr><td><span lang="de">Automatisierung</span><span lang="en">Automation</span></td><td><span lang="de">bringt Regressionstests in die automatische Ausführung</span><span lang="en">turns regression tests into automated runs</span></td></tr>
       <tr><td><span lang="de">Beobachtung</span><span lang="en">Observation</span></td><td><span lang="de">schaut nur zu und hält fest, wo das Team hängen bleibt</span><span lang="en">only watches and records where the team gets stuck</span></td></tr>
     </tbody>
-  </table>
+  </table></div>
 
   <h2 class="abschnitt"><span lang="de">Ein Durchlauf</span><span lang="en">One run</span></h2>
-  <figure class="ablauf auf">
+  <figure class="ablauf">
     <ol class="ablauf__liste">
       <li class="mensch"><b><span lang="de">Auftrag</span><span lang="en">Brief</span></b><span><span lang="de">Umfang und Testkonzept, ein Mensch bestätigt</span><span lang="en">Scope and test concept, a human confirms</span></span></li>
       <li><b><span lang="de">Verstehen</span><span lang="en">Understand</span></b><span><span lang="de">Fachmodell und Testfälle aus den Anforderungen</span><span lang="en">Domain model and test cases from the requirements</span></span></li>
@@ -140,16 +165,23 @@
   <div class="prose" lang="de"><p>Das QA-Team wird bei SPIRIT-TESTING intern genutzt und weiterentwickelt. Der Code ist nicht öffentlich.</p></div>
   <div class="prose" lang="en"><p>The QA team is used internally at SPIRIT-TESTING and is being developed further. The code is not public.</p></div>
 
+  <p class="zurueck-unten"><a class="btn btn-umriss" href="index.html#projekte"><svg class="pfeil-zurueck" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11 6l-6 6 6 6"/></svg> <span lang="de">zurück zur Startseite</span><span lang="en">back to the home page</span></a></p>
+  </div>
 </main>
 
-<footer class="wrap footer">
-  <span>&copy; 2026 Fouad Boudouhi ·
-    <a href="index.html"><span lang="de">Startseite</span><span lang="en">Home</span></a> ·
-    <a href="datenschutz.html"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a>
-  </span>
-  <span><span lang="de">Stand: Dezember 2026</span><span lang="en">Last updated: December 2026</span></span>
+<footer class="fuss">
+  <div class="wrap fuss-in">
+    <div>
+      <p class="fuss-name">Fouad Boudouhi</p>
+      <p><span lang="de">Berater für Softwaretesting · Agentic AI</span><span lang="en">Software testing consultant · Agentic AI</span></p>
+    </div>
+    <div class="fuss-rechts">
+      <p>&copy; 2026 Fouad Boudouhi · <a href="datenschutz.html"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a></p>
+      <p><span lang="de">Stand: Dezember 2026</span><span lang="en">Last updated: December 2026</span></p>
+    </div>
+  </div>
 </footer>
 
-<script src="assets/app.js?v=fa41341f" defer></script>
+<script src="assets/app.js?v=d87afff6" defer></script>
 </body>
 </html>
