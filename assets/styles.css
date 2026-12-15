@@ -449,6 +449,9 @@ html.js .bar.fest, html.js .bar.offen { background: #1b388f; box-shadow: 0 12px 
 .eintrag h4 a, .projekt h4 a { color: var(--ueber); text-decoration: none; }
 .eintrag h4 a:hover, .projekt:hover h4 a { color: var(--blau); text-decoration: underline; }
 .eintrag-text > p:not(.mehr):not(.legende) { max-width: 62ch; }
+.eintrag .chart { margin-top: 1.75rem; }
+.eintrag .chart svg { min-width: 0; }
+.eintrag .chart figcaption { margin-top: .75rem; font-size: .875rem; line-height: 1.5; color: var(--leise); max-width: 62ch; }
 
 /* Ablauf als Punktzeile, gelb dort, wo ein Mensch entscheidet */
 .punkte { display: flex; max-width: 40rem; margin-top: 1.5rem; }
@@ -464,6 +467,7 @@ html.js .bar.fest, html.js .bar.offen { background: #1b388f; box-shadow: 0 12px 
 .legende::before { content: ""; flex: none; width: .875rem; height: .875rem; border-radius: 50%; background: var(--gelb); border: 2px solid var(--auf-gelb); }
 
 .raster3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+.raster2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
 .projekt { position: relative; padding: 0; overflow: hidden; display: flex; flex-direction: column; transition: box-shadow .25s ease; }
 .projekt:hover { box-shadow: var(--schatten-hover); }
 .projekt h4 a::after { content: ""; position: absolute; inset: 0; z-index: 1; }
@@ -541,7 +545,7 @@ html.js .bar.fest, html.js .bar.offen { background: #1b388f; box-shadow: 0 12px 
 }
 @media (max-width: 980px) {
   .split { grid-template-columns: 1fr; gap: 1.5rem; }
-  .leistung, .eintrag { grid-template-columns: 1fr; }
+  .leistung, .eintrag { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* Leiste mit Menue, sobald die Links nicht mehr passen; das Menue liegt unter der Leiste */
@@ -575,12 +579,13 @@ html.js .bar.fest, html.js .bar.offen { background: #1b388f; box-shadow: 0 12px 
   .portrait img { flex: none; width: 5.5rem; border-width: 3px; border-radius: 12px; box-shadow: none; }
   .portrait figcaption { margin-top: 0; }
   .hero .btns .btn, .kontakt-text .btns .btn { flex: 1 1 100%; }
-  .raster3 { grid-template-columns: 1fr; }
+  .raster3, .raster2 { grid-template-columns: 1fr; }
   .projekt.quer { flex-direction: column; }
   .projekt.quer .bild { flex: none; aspect-ratio: 3 / 2; min-height: 0; border-right: 0; border-bottom: 1px solid var(--linie); }
-  .station, .liste-kurz li, .methoden div { grid-template-columns: 1fr; }
+  .station, .liste-kurz li, .methoden div { grid-template-columns: minmax(0, 1fr); }
   .station .zeit { padding-top: 0; }
   .punkte { flex-direction: column; gap: .6rem; }
+  .eintrag .chart svg { min-width: 34rem; }
   .punkte li { padding: 0 0 0 1.6rem; text-align: left; }
   .punkte li::before { top: .2em; left: 0; margin-left: 0; }
   .punkte li:not(:last-child)::after { top: 1.05em; left: .375rem; width: 2px; height: 100%; }

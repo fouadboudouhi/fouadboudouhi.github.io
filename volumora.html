@@ -33,7 +33,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232450c4'/%3E%3Crect x='8' y='20' width='16' height='4' rx='2' fill='%23ffc247'/%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/red-hat-display-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/red-hat-text-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/styles.css?v=26caab3c">
+<link rel="stylesheet" href="assets/styles.css?v=31a287c5">
 </head>
 <body>
 <a class="skip" href="#main"><span lang="de">Zum Inhalt springen</span><span lang="en">Skip to content</span></a>
@@ -141,7 +141,7 @@
   <h2 class="abschnitt"><span lang="de">Konten und Server</span><span lang="en">Accounts and server</span></h2>
   <figure class="aufbau">
     <svg viewBox="0 0 960 240" role="img" aria-labelledby="aufbau-titel">
-      <title id="aufbau-titel">Volumora und Prepora auf dem Handy, ein Server auf dem Raspberry Pi, dahinter Claude · Volumora and Prepora on the phone, one server on the Raspberry Pi, Claude behind it</title>
+      <title id="aufbau-titel">Volumora auf dem Handy, ein Server auf dem Raspberry Pi, dahinter Claude · Volumora on the phone, one server on the Raspberry Pi, Claude behind it</title>
       <defs>
         <marker id="pfeil" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 z"/></marker>
       </defs>
@@ -149,12 +149,9 @@
       <rect class="rahmen" x="20" y="20" width="280" height="210" rx="3"/>
       <text class="rahmen-text" x="285" y="218" text-anchor="end" lang="de">Handy</text>
       <text class="rahmen-text" x="285" y="218" text-anchor="end" lang="en">Phone</text>
-      <g class="kasten"><rect x="45" y="50" width="230" height="52" rx="3"/>
-        <text class="name" x="160" y="72" text-anchor="middle">Volumora</text>
-        <text class="rolle" x="160" y="91" text-anchor="middle">Training</text></g>
-      <g class="kasten"><rect x="45" y="130" width="230" height="52" rx="3"/>
-        <text class="name" x="160" y="152" text-anchor="middle">Prepora</text>
-        <text class="rolle" x="160" y="171" text-anchor="middle">Meal Prep</text></g>
+      <g class="kasten"><rect x="45" y="84" width="230" height="52" rx="3"/>
+        <text class="name" x="160" y="106" text-anchor="middle">Volumora</text>
+        <text class="rolle" x="160" y="125" text-anchor="middle">Training</text></g>
       <!-- Raspberry Pi -->
       <rect class="rahmen" x="380" y="20" width="320" height="210" rx="3"/>
       <text class="rahmen-text" x="685" y="218" text-anchor="end">Raspberry Pi</text>
@@ -178,26 +175,25 @@
         <text class="name" x="850" y="172" text-anchor="middle">Claude API</text>
         <text class="rolle" x="850" y="189" text-anchor="middle">Anthropic</text></g>
       <!-- Pfeile -->
-      <path class="pfeil" d="M275,76 H380"/>
-      <path class="pfeil" d="M275,156 H380"/>
+      <path class="pfeil" d="M275,110 H380"/>
       <path class="pfeil" d="M675,175 H760"/>
     </svg>
     <ul class="aufbau__liste">
-      <li lang="de"><b>Volumora</b> und <b>Prepora</b> laufen als installierte Web-Apps auf dem Handy.</li>
-      <li lang="en"><b>Volumora</b> and <b>Prepora</b> run as installed web apps on the phone.</li>
+      <li lang="de"><b>Volumora</b> läuft als installierte Web-App auf dem Handy.</li>
+      <li lang="en"><b>Volumora</b> runs as an installed web app on the phone.</li>
       <li lang="de">Ein <b>Server auf dem Raspberry Pi</b> hält Konten und Daten, schickt Push-Nachrichten und leitet an Claude weiter.</li>
       <li lang="en">A <b>server on the Raspberry Pi</b> holds accounts and data, sends push messages and relays to Claude.</li>
       <li lang="de">Den Schlüssel für die <b>Claude API</b> kennt nur der Server.</li>
       <li lang="en">Only the server knows the key for the <b>Claude API</b>.</li>
     </ul>
     <figcaption>
-      <span lang="de">Zwei Apps, ein Server. Das Handy spricht nie direkt mit Claude.</span>
-      <span lang="en">Two apps, one server. The phone never talks to Claude directly.</span>
+      <span lang="de">Hinter der App steht ein eigener Server. Das Handy spricht nie direkt mit Claude.</span>
+      <span lang="en">Behind the app sits a server of its own. The phone never talks to Claude directly.</span>
     </figcaption>
   </figure>
 
-  <div class="prose" lang="de"><p>Seit November gibt es Konten. Ein kleiner Node-Server auf einem Raspberry Pi hält die Daten, leitet Anfragen an Claude mit einem Monatsbudget je Konto weiter und schickt Push-Nachrichten. Den Claude-Schlüssel kennt nur der Server, nicht das Handy. Ein Konto gibt es nur mit Einladung. Neue Fassungen holt sich der Server nach grüner Pipeline selbst und geht zurück, wenn die neue Fassung nicht startet. <a href="prepora.html">Prepora</a>, meine zweite App, nutzt dasselbe Konto und denselben Server.</p></div>
-  <div class="prose" lang="en"><p>Since November there are accounts. A small Node server on a Raspberry Pi holds the data, relays requests to Claude with a monthly budget per account and sends push messages. Only the server knows the Claude key, never the phone. Accounts are by invitation only. The server fetches new versions by itself after a green pipeline and rolls back if the new version does not start. <a href="prepora.html">Prepora</a>, my second app, uses the same account and the same server.</p></div>
+  <div class="prose" lang="de"><p>Seit November gibt es Konten. Ein kleiner Node-Server auf einem Raspberry Pi hält die Daten, leitet Anfragen an Claude mit einem Monatsbudget je Konto weiter und schickt Push-Nachrichten. Den Claude-Schlüssel kennt nur der Server, nicht das Handy. Ein Konto gibt es nur mit Einladung. Neue Fassungen holt sich der Server nach grüner Pipeline selbst und geht zurück, wenn die neue Fassung nicht startet.</p></div>
+  <div class="prose" lang="en"><p>Since November there are accounts. A small Node server on a Raspberry Pi holds the data, relays requests to Claude with a monthly budget per account and sends push messages. Only the server knows the Claude key, never the phone. Accounts are by invitation only. The server fetches new versions by itself after a green pipeline and rolls back if the new version does not start.</p></div>
 
   <h2 class="abschnitt"><span lang="de">Stand</span><span lang="en">Status</span></h2>
   <div class="prose" lang="de"><p>154 Commits und 56 Pull Requests zwischen dem 27. September und dem 3. November 2026. Ich trainiere selbst mit der App; Konten gibt es im kleinen Kreis mit Einladung. Der Code ist öffentlich unter MIT-Lizenz, die Übungsanimationen gehören ihren Rechteinhabern. Ohne Einladung lässt sich die App in einer <a href="volumora/demo.html">Demo</a> mit zehn Wochen Beispieltraining ausprobieren.</p></div>
@@ -208,7 +204,7 @@
     <p class="btns"><a class="btn btn-gelb" href="mailto:kontakt@fouad-boudouhi.de"><span lang="de">E-Mail schreiben</span><span lang="en">Send an email</span></a><a class="btn btn-umriss" href="https://www.linkedin.com/in/fouadboudouhi" rel="me">LinkedIn</a></p>
     <nav class="weiter-nav" aria-label="Weitere Projekte">
       <a class="back" href="index.html#p-volumora"><svg class="pfeil-zurueck" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11 6l-6 6 6 6"/></svg> <span lang="de">zurück zur Startseite</span><span lang="en">back to the home page</span></a>
-      <a class="naechstes" href="prepora.html"><span class="klein-text"><span lang="de">Nächstes Projekt</span><span lang="en">Next project</span></span> <span class="titel">Prepora</span></a>
+      <a class="naechstes" href="porsche.html"><span class="klein-text"><span lang="de">Nächstes Projekt</span><span lang="en">Next project</span></span> <span class="titel"><span lang="de">Porsche 911 Targa auf Elektroantrieb</span><span lang="en">Porsche 911 Targa converted to electric</span></span></a>
     </nav>
   </aside>
   </div>

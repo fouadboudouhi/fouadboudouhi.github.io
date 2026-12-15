@@ -10,8 +10,7 @@ ki-agent.html
 ki-qa-team.html
 uft-migration.html
 investment-plattform.html
-volumora.html               die neun Projektseiten
-prepora.html
+volumora.html               die acht Projektseiten
 testautomatisierung.html
 porsche.html
 sitemap.xml                 Liste der Seiten für Suchmaschinen
@@ -71,7 +70,7 @@ Hover-Zustände.
 Kopf · Leistungen · Agenten-Harness · Projekte · Werdegang · Kontakt
 Projektseiten: agentische-entwicklung.html (Ablauf + Messung), ki-agent.html,
 ki-qa-team.html, uft-migration.html, investment-plattform.html,
-volumora.html, prepora.html, testautomatisierung.html, porsche.html
+volumora.html, testautomatisierung.html, porsche.html
 ```
 
 ## Versionsstempel
