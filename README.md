@@ -22,7 +22,8 @@ assets/styles.css           alle Farb-, Abstands- und Schriftwerte einmal auf :r
 assets/app.js               Sprache, Menü auf schmalen Schirmen, Schaubild zum Agenten-Harness, Druckansicht
 assets/fonts/               Red Hat Display und Red Hat Text, selbst gehostet
 assets/thumbs/, assets/porsche/   Bilder
-assets/og-image.png         Vorschaubild fürs Teilen, 1200x630
+assets/og-image.jpg         Vorschaubild fürs Teilen, 1200x630, als JPEG unter 256 KB
+assets/og-image.png         Vorlage dafür in voller Qualität
 ```
 
 Zwei lokale Hilfsskripte sind nicht Teil des Repositorys: ein Vorschau-Server ohne Cache
