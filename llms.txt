@@ -1,0 +1,43 @@
+# Fouad Boudouhi
+
+> Berater für Softwaretest und Testautomatisierung bei SPIRIT-TESTING im Rhein-Main-Gebiet, auch remote. Schwerpunkte: Teststrategie und Abnahme, Testautomatisierung mit Python, Robot Framework, Playwright und pytest, CI/CD sowie KI-Agenten in Test und Entwicklung (Agentic AI). Softwaretest seit 2021, Branchen Banking & Finance und Automotive. ISTQB® Certified Tester Foundation Level.
+
+Die Webseite ist zweisprachig, Deutsch und Englisch stehen in derselben Datei. Kontakt: kontakt@fouad-boudouhi.de
+
+## Leistungen
+
+- Teststrategie und Abnahme: Teststrategie und Testkonzept mit Entwicklung und Fachbereich abstimmen, Testfälle methodisch entwerfen und bis zur Abnahme durchführen. Ziel: Vor jedem Release ist klar, was geprüft ist und wo das Restrisiko liegt.
+- Testautomatisierung und CI/CD: Tests mit Robot Framework, Playwright und pytest automatisieren und als Pflicht vor jedem Merge in die Pipeline einbinden.
+- Agentic AI in Test und Entwicklung: KI-Agenten in festen Rollen mit klaren Übergaben einführen, als Multi-Agent-Workflow mit Human-in-the-Loop. Was riskant ist oder nach außen geht, gibt ein Mensch frei.
+
+## Projekte
+
+- [KI-Agent für die Testautomatisierung](https://fouad-boudouhi.de/ki-agent.html): Kundenprojekt bei einer großen Fondsgesellschaft. Ein selbst gebauter Agent Harness: Der Agent prüft Merge Requests, repariert Pipelines, schreibt Tests und legt Testfälle in Xray an, mit Guardrails, RAG über die Dokumentation, Tool Calling, menschlicher Freigabe, Prüfskripten und Context Engineering.
+- [Agentischer Entwicklungsprozess im Team](https://fouad-boudouhi.de/agentische-entwicklung.html): Bei SPIRIT-TESTING, 2026. Sechs Stufen vom Ticket bis zur Abnahme, Agenten in getrennten Rollen, Menschen bei Plan und Abnahme. Über elf Wochen gemessen kamen sechsmal so viele Pull Requests je Woche durch wie vorher.
+- [KI-QA-Team für Web-Anwendungen](https://fouad-boudouhi.de/ki-qa-team.html): Bei SPIRIT-TESTING, 2026. Agenten in sieben Testrollen prüfen eine Web-Anwendung von außen im Browser. Jeder Befund braucht einen Beleg, zu jedem bestätigten Fehler entsteht ein Regressionstest.
+- [UFT-Tests nach Playwright übersetzen](https://fouad-boudouhi.de/uft-migration.html): Bei SPIRIT-TESTING, Prototyp von Oktober 2026. Ein Parser übersetzt UFT-One-Tests aus VBScript nach festen Regeln nach Playwright und Robot Framework und berichtet zu jeder Anweisung, was aus ihr wurde.
+- [Testautomatisierung für eine Übungsanwendung](https://fouad-boudouhi.de/testautomatisierung.html): Eigenes Projekt, 12/2025 bis 02/2026. Docker-Stack, 35 UI-Testfälle in Robot Framework, API-Tests mit pytest, 4 Lastszenarien in k6, 174 Pipeline-Läufe; die Suite fand einen Fehler in der Anwendung selbst. Code: https://github.com/fouadboudouhi/test-automation-practice-toolshop
+- [Lerntool für Robot Framework](https://fouad-boudouhi.de/rf-lerntool/): Eigenes Projekt, 2026. Interaktiver Kurs mit 27 Lektionen auf Deutsch, Robot Framework läuft direkt im Browser. Code: https://github.com/fouadboudouhi/rf-lerntool
+- [Investment-Plattform für Immobilien](https://fouad-boudouhi.de/investment-plattform.html): Privater Auftraggeber, Oktober 2026. Webanwendung von der Deal-Pipeline bis zum Portfolio, mit Agenten gebaut und mit Playwright auf Desktop und Handy getestet. Nicht öffentlich.
+- [Volumora](https://fouad-boudouhi.de/volumora.html): Eigenes Projekt seit 09/2026. Installierbare Trainings-App mit KI-Assistent, 72 Playwright-Tests und 54 Unit-Tests, jeder Pull Request erst nach grüner Pipeline. Demo: https://fouad-boudouhi.de/volumora/demo.html
+- [Porsche 911 Targa auf Elektroantrieb](https://fouad-boudouhi.de/porsche.html): Aus der Studienzeit, 2017 bis 2019. Ein 911 Targa von 1981, auf Elektroantrieb umgebaut.
+
+## Werdegang
+
+- Seit 07/2026: Berater für Softwaretesting und agentische Entwicklung, SPIRIT-TESTING Software & Services GmbH (Teil der testSolutions GmbH).
+- 04/2021 bis 07/2026: Systemingenieur bei der tracetronic GmbH, Absicherung von Steuergeräte-Software an HiL- und XIL-Prüfständen und im Fahrzeug, mit ecu.test und test.guide.
+- 10/2016 bis 09/2021: B.Sc. Mechatronik, Hochschule Darmstadt.
+- Sprachen: Deutsch, Englisch, Darija, Tamazight.
+
+## Profile
+
+- [LinkedIn](https://www.linkedin.com/in/fouadboudouhi)
+- [GitHub](https://github.com/fouadboudouhi)
+
+## English summary
+
+Fouad Boudouhi is a software testing and test automation consultant at SPIRIT-TESTING in the Rhine-Main region of Germany, also working remotely. He works on test strategy and acceptance, test automation with Python, Robot Framework, Playwright and pytest, CI/CD, and AI agents in testing and development. Software testing since 2021, in banking & finance and automotive. ISTQB® Certified Tester Foundation Level.
+
+## Optional
+
+- [Datenschutz](https://fouad-boudouhi.de/datenschutz.html)

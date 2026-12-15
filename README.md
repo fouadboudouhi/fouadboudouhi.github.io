@@ -14,6 +14,9 @@ volumora.html               die acht Projektseiten
 testautomatisierung.html
 porsche.html
 sitemap.xml                 Liste der Seiten für Suchmaschinen
+llms.txt                    Kurzfassung für KI-Suchmaschinen (Leistungen, Projekte, Werdegang)
+457c8d0bd96144ef4e2609105e1d3880.txt  Schlüssel für IndexNow (meldet geänderte Seiten an Bing)
+favicon.ico, assets/icons/  Seitensymbol als Datei, damit es auch in Suchergebnissen erscheint
 datenschutz.html, 404.html
 assets/styles.css           alle Farb-, Abstands- und Schriftwerte einmal auf :root
 assets/app.js               Sprache, Menü auf schmalen Schirmen, Schaubild zum Agenten-Harness, Druckansicht
