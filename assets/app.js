@@ -34,6 +34,13 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && bar.classList.contains('offen')) { setMenu(false); menuBtn.focus(); } });
   }
 
+  /* Leiste: bekommt einen Grund, sobald die Seite gescrollt ist */
+  if (bar) {
+    var setzeFest = function () { bar.classList.toggle('fest', window.scrollY > 8); };
+    setzeFest();
+    window.addEventListener('scroll', setzeFest, { passive: true });
+  }
+
   /* Als PDF speichern */
   document.querySelectorAll('[data-print]').forEach(function (b) {
     b.addEventListener('click', function () {
@@ -47,6 +54,14 @@
   if (!fig) return;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
   if (reduce.matches) return; // statisch: alle acht Schritte stehen da
+  /* Nur auf breiten Schirmen laeuft das Schaubild; schmal steht die Liste ruhig da */
+  var breit = window.matchMedia('(min-width: 1024px)');
+  var gestartet = false;
+  function wennBreit() { if (breit.matches && !gestartet) { gestartet = true; starte(); } }
+  if (breit.addEventListener) breit.addEventListener('change', wennBreit);
+  wennBreit();
+
+  function starte() {
 
   var list = fig.querySelector('.steps');
   var items = Array.prototype.slice.call(fig.querySelectorAll('.steps li'));
@@ -54,7 +69,12 @@
   var ctl = fig.querySelector('.harness-ctl');
   var play = fig.querySelector('[data-play]');
   var count = fig.querySelector('[data-count]');
-  var DWELL = 4600;
+  /* Verweildauer je Schritt nach Textlaenge: 2,5 s plus 0,3 s je Wort */
+  function dauer(i) {
+    var l = root.getAttribute('data-lang') || 'de', n = 0;
+    Array.prototype.forEach.call(items[i].querySelectorAll('[lang="' + l + '"]'), function (x) { n += x.textContent.trim().split(/\s+/).length; });
+    return 2500 + 300 * n;
+  }
   var cur = 0, timer = null, paused = false, visible = false;
 
   /* Raeumliche Ansicht: drei Ebenen uebereinander. Ein Ort ist [Ebene, u, v];
@@ -192,18 +212,24 @@
     count.textContent = String(i + 1);
     raum(i, vorher);
   }
-  function tick() { show((cur + 1) % items.length); }
+  /* Ein Durchlauf, dann bleibt das Schaubild beim letzten Schritt stehen */
   function run() {
     stop();
-    if (!paused && visible) timer = window.setInterval(tick, DWELL);
+    if (paused || !visible) return;
+    timer = window.setTimeout(function () {
+      timer = null;
+      if (cur === items.length - 1) { pause(true); return; }
+      show(cur + 1);
+      run();
+    }, dauer(cur));
   }
-  function stop() { if (timer) { window.clearInterval(timer); timer = null; } }
+  function stop() { if (timer) { window.clearTimeout(timer); timer = null; } }
   function pause(p) {
     paused = p;
     play.setAttribute('aria-pressed', String(p));
     run();
   }
-  play.addEventListener('click', function () { pause(!paused); if (!paused) tick(); });
+  play.addEventListener('click', function () { if (paused) { show(cur === items.length - 1 ? 0 : cur + 1); pause(false); } else { pause(true); } });
 
   cur = -1;
   show(0);
@@ -221,4 +247,5 @@
   reduce.addEventListener && reduce.addEventListener('change', function (e) {
     if (e.matches) { pause(true); }
   });
+  }
 })();

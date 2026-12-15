@@ -33,7 +33,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232450c4'/%3E%3Crect x='8' y='20' width='16' height='4' rx='2' fill='%23ffc247'/%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/red-hat-display-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/red-hat-text-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/styles.css?v=e1a76589">
+<link rel="stylesheet" href="assets/styles.css?v=26caab3c">
 </head>
 <body>
 <a class="skip" href="#main"><span lang="de">Zum Inhalt springen</span><span lang="en">Skip to content</span></a>
@@ -41,23 +41,22 @@
 <header class="bar" id="kopf">
   <div class="wrap bar-in">
     <a class="brand" href="index.html">Fouad Boudouhi</a>
-    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav-links" hidden>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      <span class="lbl"><span lang="de">Menü</span><span lang="en">Menu</span></span>
-    </button>
     <nav class="nav" id="nav-links" aria-label="Abschnitte">
-      <a href="index.html#ki"><span lang="de">KI-Agenten</span><span lang="en">AI agents</span></a>
-      <a href="index.html#arbeit"><span lang="de">Leistungen</span><span lang="en">Services</span></a>
+      <a href="index.html#leistungen"><span lang="de">Leistungen</span><span lang="en">Services</span></a>
       <a href="index.html#projekte"><span lang="de">Projekte</span><span lang="en">Projects</span></a>
       <a href="index.html#werdegang"><span lang="de">Werdegang</span><span lang="en">Career</span></a>
-      <a href="index.html#faehigkeiten"><span lang="de">Werkzeuge</span><span lang="en">Tools</span></a>
-      <a href="index.html#kontakt"><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
+      <a class="nav-kontakt" href="index.html#kontakt"><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
     </nav>
     <div class="tools">
       <span class="lang-sw" role="group" aria-label="Sprache / Language">
         <button type="button" data-set-lang="de">DE</button>
         <button type="button" data-set-lang="en">EN</button>
       </span>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav-links" hidden>
+        <svg class="i-auf" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="i-zu" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        <span class="lbl"><span lang="de">Menü</span><span lang="en">Menu</span></span>
+      </button>
     </div>
   </div>
 </header>
@@ -65,19 +64,17 @@
 <main id="main" class="projektseite">
   <div class="band seitenkopf seitenkopf--karte">
    <div class="wrap">
-    <a class="back" href="index.html#projekte"><svg class="pfeil-zurueck" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11 6l-6 6 6 6"/></svg> <span lang="de">zurück zur Startseite</span><span lang="en">back to the home page</span></a>
-    <p class="rubrik"><span lang="de">Projekt</span><span lang="en">Project</span></p>
+    <a class="back" href="index.html#p-prepora"><svg class="pfeil-zurueck" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11 6l-6 6 6 6"/></svg> <span lang="de">zurück zur Startseite</span><span lang="en">back to the home page</span></a>
+    <p class="rubrik"><span lang="de">Eigenes Projekt, 11/2026</span><span lang="en">Own project, 11/2026</span></p>
     <h1>Prepora</h1>
     <p class="projektseite__unter">
     <span lang="de">Einmal kochen, die ganze Woche essen. In zwei Tagen mit Agenten gebaut.</span>
     <span lang="en">Cook once, eat all week. Built with agents in two days.</span>
   </p>
     <p class="projektseite__meta">
-    <span>11/2026</span>
-    <span><span lang="de">Eigenes Projekt</span><span lang="en">Own project</span></span>
-    <span>JavaScript</span>
     <span>Claude API</span>
     <span><a href="https://github.com/fouadboudouhi/prepora" rel="noopener"><span lang="de">Code auf GitHub</span><span lang="en">Code on GitHub</span></a></span>
+    <span>Playwright</span>
   </p>
    </div>
   </div>
@@ -180,7 +177,14 @@
   <div class="prose" lang="de"><p>Gebaut am 3. und 4. November 2026 in elf Pull Requests. Anmeldung und Claude über den Server laufen auf der echten Seite. Was nur ein echtes iPhone zeigen kann, etwa der Timer-Alarm per Push bei gesperrtem Bildschirm oder dass der Bildschirm beim Kochen anbleibt, steht noch aus. Der Code ist öffentlich unter MIT-Lizenz. Seit Dezember 2026 ist die App pausiert.</p></div>
   <div class="prose" lang="en"><p>Built on 3 and 4 November 2026 in eleven pull requests. Sign-in and Claude through the server work on the live site. What only a real iPhone can show, such as the timer alarm by push on a locked screen or the screen staying on while cooking, is still to be checked. The code is public under the MIT licence. The app has been paused since December 2026.</p></div>
 
-  <p class="zurueck-unten"><a class="btn btn-umriss" href="index.html#projekte"><svg class="pfeil-zurueck" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11 6l-6 6 6 6"/></svg> <span lang="de">zurück zur Startseite</span><span lang="en">back to the home page</span></a></p>
+  <aside class="weiter" aria-label="Kontakt und weitere Projekte">
+    <p class="weiter-satz"><span lang="de">Fragen zu diesem Projekt oder ein ähnliches Vorhaben? Schreiben Sie mir.</span><span lang="en">Questions about this project, or something similar in mind? Get in touch.</span></p>
+    <p class="btns"><a class="btn btn-gelb" href="mailto:kontakt@fouad-boudouhi.de"><span lang="de">E-Mail schreiben</span><span lang="en">Send an email</span></a><a class="btn btn-umriss" href="https://www.linkedin.com/in/fouadboudouhi" rel="me">LinkedIn</a></p>
+    <nav class="weiter-nav" aria-label="Weitere Projekte">
+      <a class="back" href="index.html#p-prepora"><svg class="pfeil-zurueck" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11 6l-6 6 6 6"/></svg> <span lang="de">zurück zur Startseite</span><span lang="en">back to the home page</span></a>
+      <a class="naechstes" href="porsche.html"><span class="klein-text"><span lang="de">Nächstes Projekt</span><span lang="en">Next project</span></span> <span class="titel"><span lang="de">Porsche 911 Targa auf Elektroantrieb</span><span lang="en">Porsche 911 Targa converted to electric</span></span></a>
+    </nav>
+  </aside>
   </div>
 </main>
 
@@ -188,7 +192,7 @@
   <div class="wrap fuss-in">
     <div>
       <p class="fuss-name">Fouad Boudouhi</p>
-      <p><span lang="de">Berater für Softwaretesting · Agentic AI</span><span lang="en">Software testing consultant · Agentic AI</span></p>
+      <p><span lang="de">Softwaretest, Testautomatisierung und KI-Agenten</span><span lang="en">Software testing, test automation and AI agents</span></p>
     </div>
     <div class="fuss-rechts">
       <p>&copy; 2026 Fouad Boudouhi · <a href="datenschutz.html"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a></p>
@@ -197,6 +201,6 @@
   </div>
 </footer>
 
-<script src="assets/app.js?v=2eed9b9c" defer></script>
+<script src="assets/app.js?v=22e605c4" defer></script>
 </body>
 </html>

@@ -39,16 +39,18 @@ der lokale Vorschau-Server schaltet ihn ab.
 
 **Nur hell**, es gibt keinen Dunkelmodus. Der Kopf, das Band zum Agenten-Harness und der
 Kontakt liegen auf einem blauen Verlauf, die übrigen Abschnitte wechseln zwischen warmem
-Fastweiß und Weiß; Inhalte stehen in weißen Karten. Blau ist die Leitfarbe, ein warmes
-Gelb der Akzent: Knöpfe auf Blau, betonte Wörter, der aktive Schritt im Schaubild. Zwei
+Fastweiß und Weiß; Projekte stehen in weißen Karten. Die Leiste läuft beim Scrollen mit.
+Blau ist die Leitfarbe, ein warmes Gelb der Akzent, und zwar nur für die Hauptaktion und
+für die Stellen, an denen ein Mensch entscheidet (dazu der aktive Schritt im Schaubild). Zwei
 Schriften, beide selbst gehostet: **Red Hat Display** für Überschriften und Knöpfe,
 **Red Hat Text** für Fließtext. Monospace steht nur bei Code. Alle Farb-, Abstands- und
 Schriftwerte stehen als Variablen auf `:root`; die Farben auf Blau gelten innerhalb von
 `.band`.
 
-**Projektseiten:** blaues Band mit Rücklink, Titel und Stichworten, darunter eine weiße
-Karte mit den Kennzahlen, dann der Text in einer mittigen Lesespalte. Schaubilder,
-Tabellen und Fotos stehen in weißen Karten.
+**Projektseiten:** blaues Band mit Rücklink, Art des Projekts, Titel und Stichworten,
+darunter eine weiße Karte mit den Kennzahlen, dann der Text in einer mittigen Lesespalte.
+Schaubilder, Tabellen und Fotos stehen in weißen Karten. Am Ende stehen Kontakt, der
+Rückweg zur eigenen Karte auf der Startseite und das nächste Projekt.
 
 **Zwei Sprachen in einer Datei:** Jeder Text steht als Paar `<span lang="de">` /
 `<span lang="en">`, das CSS blendet die jeweils andere aus (`data-lang` auf `<html>`,
@@ -57,15 +59,16 @@ gemerkt unter `fb-lang`).
 **Bewegung:** Nur das Schaubild zum Agenten-Harness bewegt sich. Ab 1024 Pixel Breite
 zeigt es drei Ebenen übereinander: Mensch, Agent, Werkzeuge und Prüfung. Die acht Schritte
 stehen als Schilder darauf, ein Punkt wandert den Weg entlang und zieht eine gelbe Spur,
-daneben stehen Name und Satz des aktiven Schritts. Es lässt sich anhalten, ein Klick auf
-ein Schild springt dorthin. Auf schmaleren Schirmen, ohne JavaScript und bei
+daneben stehen Name und Satz des aktiven Schritts. Jeder Schritt bleibt so lange stehen,
+wie sein Text zum Lesen braucht; nach einem Durchlauf hält das Schaubild an. Es lässt sich
+anhalten, ein Klick auf ein Schild springt dorthin. Auf schmaleren Schirmen, ohne JavaScript und bei
 `prefers-reduced-motion` stehen alle acht Schritte als Liste da. Sonst gibt es nur
 Hover-Zustände.
 
 ## Aufbau
 
 ```
-Kopf · Agentic AI · Agenten-Harness · Leistungen · Projekte · Vorgehen · Werdegang · Werkzeuge · Kontakt
+Kopf · Leistungen · Agenten-Harness · Projekte · Werdegang · Kontakt
 Projektseiten: agentische-entwicklung.html (Ablauf + Messung), ki-agent.html,
 ki-qa-team.html, uft-migration.html, investment-plattform.html,
 volumora.html, prepora.html, testautomatisierung.html, porsche.html
