@@ -450,7 +450,6 @@ html.js .bar.fest, html.js .bar.offen { background: #1b388f; box-shadow: 0 12px 
 .eintrag h4 a:hover, .projekt:hover h4 a { color: var(--blau); text-decoration: underline; }
 .eintrag-text > p:not(.mehr):not(.legende) { max-width: 62ch; }
 .eintrag .chart { margin-top: 1.75rem; }
-.eintrag .chart svg { min-width: 0; }
 .eintrag .chart figcaption { margin-top: .75rem; font-size: .875rem; line-height: 1.5; color: var(--leise); max-width: 62ch; }
 
 /* Ablauf als Punktzeile, gelb dort, wo ein Mensch entscheidet */
@@ -585,7 +584,6 @@ html.js .bar.fest, html.js .bar.offen { background: #1b388f; box-shadow: 0 12px 
   .station, .liste-kurz li, .methoden div { grid-template-columns: minmax(0, 1fr); }
   .station .zeit { padding-top: 0; }
   .punkte { flex-direction: column; gap: .6rem; }
-  .eintrag .chart svg { min-width: 34rem; }
   .punkte li { padding: 0 0 0 1.6rem; text-align: left; }
   .punkte li::before { top: .2em; left: 0; margin-left: 0; }
   .punkte li:not(:last-child)::after { top: 1.05em; left: .375rem; width: 2px; height: 100%; }
@@ -761,9 +759,9 @@ figure.ablauf { counter-reset: none; }
   .ablauf .ablauf__liste li:not(:last-child)::after { left: 15px; right: -1.25rem; top: 6.5px; bottom: auto; width: auto; height: 2px; }
 }
 
-/* Wochendiagramm */
-.chart { overflow-x: auto; }
-.chart svg { display: block; width: 100%; min-width: 760px; height: auto; overflow: visible; }
+/* Wochendiagramm: ohne viewBox, Waagerechtes in Prozent, Senkrechtes und Schrift in festen Maßen.
+   So passt es in jede Breite, und die Schrift bleibt gleich groß. */
+.chart > svg { display: block; width: calc(100% - 2.125rem); height: 228px; margin-left: 2.125rem; overflow: visible; }
 .chart text { font-family: var(--f-text); }
 .chart .netz { stroke: var(--linie); stroke-width: 1; }
 .chart .basis { stroke: #b9b5ad; stroke-width: 1; }
@@ -771,9 +769,9 @@ figure.ablauf { counter-reset: none; }
 .chart .balken--neu rect { fill: var(--blau); }
 .chart .balken:hover rect { fill: var(--blau-hover); }
 .chart .marke-linie { stroke: var(--ueber); stroke-width: 1.25; stroke-dasharray: 4 4; }
-.chart .achse { font-size: 16px; fill: var(--leise); color: var(--leise); }
-.chart .marke-text { font-size: 16px; font-weight: 600; fill: var(--ueber); color: var(--ueber); }
-.chart .wert { font-size: 18px; font-weight: 700; fill: var(--blau); color: var(--blau); }
+.chart .achse { font-size: .8125rem; fill: var(--leise); color: var(--leise); }
+.chart .marke-text { font-size: .8125rem; font-weight: 600; fill: var(--ueber); color: var(--ueber); }
+.chart .wert { font-size: .9375rem; font-weight: 700; fill: var(--blau); color: var(--blau); }
 
 /* Zahlen der Messung */
 .zahlen { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
@@ -839,12 +837,11 @@ figure.ablauf { counter-reset: none; }
 .stufen figcaption { margin-top: .5rem; }
 
 /* Aufbau-Skizzen */
-.aufbau { overflow-x: auto; }
-.aufbau svg { display: block; width: 100%; min-width: 832px; height: auto; overflow: visible; }
+.aufbau svg { display: block; width: 100%; height: auto; overflow: visible; }
 .aufbau text { font-family: var(--f-text); }
 .aufbau .kasten rect { fill: #eef2fc; stroke: #b5c4ec; stroke-width: 1.25; }
 .aufbau .name { font-family: var(--f-display); font-size: 17px; font-weight: 700; fill: var(--ueber); color: var(--ueber); line-height: normal; }
-.aufbau .rolle { font-size: 14px; fill: var(--leise); color: var(--leise); }
+.aufbau .rolle { font-size: 14.5px; fill: var(--leise); color: var(--leise); }
 .aufbau .pfeil { fill: none; stroke: #7d8496; stroke-width: 1.5; marker-end: url(#pfeil); }
 .aufbau marker path { fill: #7d8496; }
 .aufbau .rahmen { fill: none; stroke: #9aa6c6; stroke-width: 1.25; stroke-dasharray: 5 5; }
@@ -854,7 +851,7 @@ figure.ablauf { counter-reset: none; }
 .aufbau__liste li + li { margin-top: .6rem; }
 .aufbau__liste li::before { content: ""; position: absolute; left: .1rem; top: .62em; width: .45rem; height: .45rem; border-radius: 2px; background: var(--blau); }
 .aufbau__liste b { color: var(--ueber); font-weight: 600; }
-@media (max-width: 40rem) {
+@media screen and (max-width: 52rem) {
   .aufbau svg { display: none; }
   .aufbau__liste { display: block; }
 }
@@ -894,8 +891,20 @@ figure.ablauf { counter-reset: none; }
 }
 .fehlerseite .tbl a { color: var(--blau); }
 .fehlerseite .tbl a:hover { color: var(--blau-hover); }
-.vier { min-width: 34rem; }
 .vier td.e { color: var(--blau); }
+@media (max-width: 40rem) {
+  .vier thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .vier tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 1rem; padding: .8rem 0; border-bottom: 1px solid var(--linie); }
+  .vier tr:first-child { padding-top: 0; }
+  .vier tr:last-child { padding-bottom: 0; border-bottom: 0; }
+  .tbl.vier td, .tbl.vier td + td { padding: 0; border: 0; text-align: left; }
+  .vier td.e { grid-area: 1 / 2; }
+  .vier td:nth-child(2), .vier td:nth-child(3) { grid-column: 1 / -1; font-size: .9375rem; color: var(--leise); }
+  html[data-lang="de"] .vier td:nth-child(2)::before { content: "Erwartet: "; }
+  html[data-lang="de"] .vier td:nth-child(3)::before { content: "Tatsächlich: "; }
+  html[data-lang="en"] .vier td:nth-child(2)::before { content: "Expected: "; }
+  html[data-lang="en"] .vier td:nth-child(3)::before { content: "Actual: "; }
+}
 .status { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.5rem; }
 .status > span {
   font-size: .875rem; font-weight: 600; line-height: 1.3; padding: .4rem .7rem; border-radius: 7px;
@@ -916,14 +925,18 @@ figure.ablauf { counter-reset: none; }
   .abschnitt { font-size: 1.5rem; }
   .zahlen { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
   .zahlen .zahl { padding: 1rem; }
-  .chart svg { min-width: 0; }
-  .chart .achse, .chart .marke-text { font-size: 38px; }
-  .chart .wert { font-size: 40px; }
   .stufe { grid-template-columns: 1fr; gap: .4rem; }
   .stufe + .stufe { margin-top: .5rem; }
   .zurueck-unten .btn { width: 100%; }
   .fehlerseite { min-height: 0; }
 }
+@media (max-width: 480px) {
+  .tbl th { letter-spacing: 0; }
+  .tbl th + th, .tbl td + td { padding-left: .75rem; }
+}
+/* Sehr schmale Handys: lange Wörter in der Überschrift und die letzte Woche am Diagramm */
+@media (max-width: 22.5rem) { .seitenkopf h1 { font-size: 1.8rem; } }
+@media (max-width: 21.25rem) { .chart .achse--ende { display: none; } }
 @media (max-width: 1100px) and (min-width: 761px) {
   .kennzahlen { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .kennzahlen > div:nth-child(odd) { border-left: 0; }
