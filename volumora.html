@@ -21,11 +21,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <script>
 (function () {
-  var d = document.documentElement, lang;
-  try { lang = localStorage.getItem('fb-lang'); } catch (e) {}
-  if (lang !== 'de' && lang !== 'en') {
-    lang = ((navigator.language || 'de').slice(0, 2).toLowerCase() === 'en') ? 'en' : 'de';
-  }
+  var d = document.documentElement, lang = 'de';
+  try { if (localStorage.getItem('fb-lang') === 'en') lang = 'en'; } catch (e) {}
   d.lang = lang; d.setAttribute('data-lang', lang);
   d.classList.add('js');
 })();
@@ -50,7 +47,7 @@
         "de",
         "en"
       ],
-      "dateModified": "2026-12-15",
+      "dateModified": "2026-12-15T11:01:03+01:00",
       "isPartOf": {
         "@type": "WebSite",
         "@id": "https://fouad-boudouhi.de/#website",
