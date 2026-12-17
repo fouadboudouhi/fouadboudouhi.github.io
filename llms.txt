@@ -4,7 +4,7 @@
 
 Die Webseite ist zweisprachig, Deutsch und Englisch stehen in derselben Datei. Kontakt: kontakt@fouad-boudouhi.de
 
-## Leistungen
+## Schwerpunkte
 
 - Teststrategie und Abnahme: Teststrategie und Testkonzept mit Entwicklung und Fachbereich abstimmen, Testfälle methodisch entwerfen und bis zur Abnahme durchführen. Ziel: Vor jedem Release ist klar, was geprüft ist und wo das Restrisiko liegt.
 - Testautomatisierung und CI/CD: Tests mit Robot Framework, Playwright und pytest automatisieren und als Pflicht vor jedem Merge in die Pipeline einbinden.
@@ -12,10 +12,10 @@ Die Webseite ist zweisprachig, Deutsch und Englisch stehen in derselben Datei. K
 
 ## Projekte
 
-- [KI-Agent für die Testautomatisierung](https://fouad-boudouhi.de/ki-agent.html): Kundenprojekt bei einer großen Fondsgesellschaft. Ein selbst gebauter Agent Harness: Der Agent prüft Merge Requests, repariert Pipelines, schreibt Tests und legt Testfälle in Xray an, mit Guardrails, RAG über die Dokumentation, Tool Calling, menschlicher Freigabe, Prüfskripten und Context Engineering.
-- [Agentischer Entwicklungsprozess im Team](https://fouad-boudouhi.de/agentische-entwicklung.html): Bei SPIRIT-TESTING, 2026. Sechs Stufen vom Ticket bis zur Abnahme, Agenten in getrennten Rollen, Menschen bei Plan und Abnahme. Über elf Wochen gemessen kamen sechsmal so viele Pull Requests je Woche durch wie vorher.
-- [KI-QA-Team für Web-Anwendungen](https://fouad-boudouhi.de/ki-qa-team.html): Bei SPIRIT-TESTING, 2026. Agenten in sieben Testrollen prüfen eine Web-Anwendung von außen im Browser. Jeder Befund braucht einen Beleg, zu jedem bestätigten Fehler entsteht ein Regressionstest.
-- [UFT-Tests nach Playwright übersetzen](https://fouad-boudouhi.de/uft-migration.html): Bei SPIRIT-TESTING, Prototyp von Oktober 2026. Ein Parser übersetzt UFT-One-Tests aus VBScript nach festen Regeln nach Playwright und Robot Framework und berichtet zu jeder Anweisung, was aus ihr wurde.
+- [KI-Agent für die Testautomatisierung](https://fouad-boudouhi.de/ki-agent.html): Kundenprojekt bei SPIRIT-TESTING, für eine große Fondsgesellschaft. Ein selbst gebauter Agent Harness: Der Agent prüft Merge Requests, repariert Pipelines, schreibt Tests und legt Testfälle in Xray an, mit Guardrails, RAG über die Dokumentation, Tool Calling, menschlicher Freigabe, Prüfskripten und Context Engineering.
+- [Agentischer Entwicklungsprozess im Team](https://fouad-boudouhi.de/agentische-entwicklung.html): Sechs Stufen vom Ticket bis zur Abnahme, Agenten in getrennten Rollen, Menschen bei Plan und Abnahme. Über elf Wochen gemessen kamen sechsmal so viele Pull Requests je Woche durch wie vorher.
+- [KI-QA-Team für Web-Anwendungen](https://fouad-boudouhi.de/ki-qa-team.html): Agenten in sieben Testrollen prüfen eine Web-Anwendung von außen im Browser. Jeder Befund braucht einen Beleg, zu jedem bestätigten Fehler entsteht ein Regressionstest.
+- [UFT-Tests nach Playwright übersetzen](https://fouad-boudouhi.de/uft-migration.html): Prototyp von Oktober 2026. Ein Parser übersetzt UFT-One-Tests aus VBScript nach festen Regeln nach Playwright und Robot Framework und berichtet zu jeder Anweisung, was aus ihr wurde.
 - [Testautomatisierung für eine Übungsanwendung](https://fouad-boudouhi.de/testautomatisierung.html): Eigenes Projekt, 12/2025 bis 02/2026. Docker-Stack, 35 UI-Testfälle in Robot Framework, API-Tests mit pytest, 4 Lastszenarien in k6, 174 Pipeline-Läufe; die Suite fand einen Fehler in der Anwendung selbst. Code: https://github.com/fouadboudouhi/test-automation-practice-toolshop
 - [Lerntool für Robot Framework](https://fouad-boudouhi.de/rf-lerntool/): Eigenes Projekt, 2026. Interaktiver Kurs mit 27 Lektionen auf Deutsch, Robot Framework läuft direkt im Browser. Code: https://github.com/fouadboudouhi/rf-lerntool
 - [Investment-Plattform für Immobilien](https://fouad-boudouhi.de/investment-plattform.html): Privater Auftraggeber, Oktober 2026. Webanwendung von der Deal-Pipeline bis zum Portfolio, mit Agenten gebaut und mit Playwright auf Desktop und Handy getestet. Nicht öffentlich.

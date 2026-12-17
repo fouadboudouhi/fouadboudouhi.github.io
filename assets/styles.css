@@ -416,18 +416,17 @@ html.js .bar.fest, html.js .bar.offen { background: #1b388f; box-shadow: 0 12px 
 }
 .harness-fuss p:first-child { max-width: 46rem; color: var(--band-text); }
 
-/* Leistungen: drei Zeilen, links der Titel, rechts der Text */
-#leistungen { padding-top: clamp(3rem, 2rem + 2.5vw, 3.75rem); }
-.leistungen { border-top: 1px solid var(--linie); }
-.leistung {
+/* Schwerpunkte: drei Zeilen, links der Titel, rechts der Text */
+#schwerpunkte { padding-top: clamp(3rem, 2rem + 2.5vw, 3.75rem); }
+.schwerpunkte { border-top: 1px solid var(--linie); }
+.schwerpunkt {
   display: grid; grid-template-columns: minmax(0, 19rem) minmax(0, 1fr);
   gap: .75rem clamp(2rem, 1rem + 4vw, 5rem);
   padding: clamp(1.75rem, 1.25rem + 1.5vw, 2.5rem) 0;
   border-bottom: 1px solid var(--linie);
 }
-.leistung h3 { font-size: clamp(1.25rem, 1.1rem + .5vw, 1.5rem); font-weight: 700; line-height: 1.25; }
-.leistung-text p { max-width: 62ch; }
-.leistung .ergebnis { margin-top: .75rem; color: var(--ueber); font-weight: 600; }
+.schwerpunkt h3 { font-size: clamp(1.25rem, 1.1rem + .5vw, 1.5rem); font-weight: 700; line-height: 1.25; }
+.schwerpunkt-text p { max-width: 62ch; }
 .kontakt-zeile { margin-top: 2rem; font-size: 1.125rem; color: var(--ueber); }
 .kontakt-zeile a { font-weight: 600; }
 
@@ -544,7 +543,7 @@ html.js .bar.fest, html.js .bar.offen { background: #1b388f; box-shadow: 0 12px 
 }
 @media (max-width: 980px) {
   .split { grid-template-columns: 1fr; gap: 1.5rem; }
-  .leistung, .eintrag { grid-template-columns: minmax(0, 1fr); }
+  .schwerpunkt, .eintrag { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* Leiste mit Menue, sobald die Links nicht mehr passen; das Menue liegt unter der Leiste */
@@ -613,7 +612,7 @@ html.js .bar.fest, html.js .bar.offen { background: #1b388f; box-shadow: 0 12px 
   .portrait img { box-shadow: none; border-color: #ccc; }
   details > * { display: block; }
   h2, h3, h4, .rubrik { break-after: avoid; }
-  .leistung, .eintrag, .projekt, .station, .liste-kurz li { break-inside: avoid; }
+  .schwerpunkt, .eintrag, .projekt, .station, .liste-kurz li { break-inside: avoid; }
 }
 
 /* ===== Unterseiten ===== */

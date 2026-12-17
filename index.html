@@ -32,7 +32,7 @@
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/red-hat-display-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/red-hat-text-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/styles.css?v=b2f5cb32">
+<link rel="stylesheet" href="assets/styles.css?v=427b24a9">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -47,7 +47,7 @@
         "de",
         "en"
       ],
-      "dateModified": "2026-12-17T12:42:54+01:00",
+      "dateModified": "2026-12-17T15:56:13+01:00",
       "isPartOf": {
         "@id": "https://fouad-boudouhi.de/#website"
       },
@@ -145,7 +145,7 @@
   <div class="wrap bar-in">
     <a class="brand" href="#top">Fouad Boudouhi</a>
     <nav class="nav" id="nav-links" aria-label="Abschnitte">
-      <a href="#leistungen"><span lang="de">Leistungen</span><span lang="en">Services</span></a>
+      <a href="#schwerpunkte"><span lang="de">Schwerpunkte</span><span lang="en">Focus</span></a>
       <a href="#projekte"><span lang="de">Projekte</span><span lang="en">Projects</span></a>
       <a href="#werdegang"><span lang="de">Werdegang</span><span lang="en">Career</span></a>
       <a class="nav-kontakt" href="#kontakt"><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
@@ -197,42 +197,39 @@
    </div>
   </section>
 
-  <section id="leistungen" class="sec weiss" aria-labelledby="h-leistungen">
+  <section id="schwerpunkte" class="sec weiss" aria-labelledby="h-schwerpunkte">
    <div class="wrap">
     <div class="sec-kopf">
-      <h2 id="h-leistungen"><span lang="de">Leistungen</span><span lang="en">Services</span></h2>
+      <h2 id="h-schwerpunkte"><span lang="de">Schwerpunkte</span><span lang="en">Focus areas</span></h2>
       <p class="lede">
         <span lang="de">Testen ist der Kern meiner Arbeit. KI-Agenten setze ich dort ein, wo sie dem Team Routinearbeit abnehmen.</span>
         <span lang="en">Testing is the core of my work. I use AI agents where they take routine work off the team.</span>
       </p>
     </div>
-    <div class="leistungen">
-      <article class="leistung">
+    <div class="schwerpunkte">
+      <article class="schwerpunkt">
         <h3><span lang="de">Teststrategie und Abnahme</span><span lang="en">Test strategy and acceptance</span></h3>
-        <div class="leistung-text">
-          <p><span lang="de">Kurz vor dem Release ist oft unklar, was getestet ist und was nicht. Ich stimme Teststrategie und Testkonzept mit Entwicklung und Fachbereich ab, entwerfe die Testfälle methodisch und führe sie bis zur Abnahme durch.</span><span lang="en">Shortly before release, it is often unclear what has been tested and what has not. I agree the test strategy and test concept with engineering and the business side, design the test cases methodically and run them through to acceptance.</span></p>
-          <p class="ergebnis"><span lang="de">Danach ist vor jedem Release klar, was geprüft ist und wo das Restrisiko liegt.</span><span lang="en">After that, it is clear before every release what has been checked and where the remaining risk lies.</span></p>
+        <div class="schwerpunkt-text">
+          <p><span lang="de">Ich stimme Teststrategie und Testkonzept mit Entwicklung und Fachbereich ab, entwerfe die Testfälle methodisch und führe sie bis zur Abnahme durch. Vor einem Release soll klar sein, was geprüft ist und wo das Restrisiko liegt.</span><span lang="en">I agree the test strategy and test concept with engineering and the business side, design the test cases methodically and run them through to acceptance. Before a release it should be clear what has been checked and where the remaining risk lies.</span></p>
           <p class="mehr"><a href="#werdegang"><span lang="de">Wo ich das gemacht habe</span><span lang="en">Where I have done this</span></a></p>
         </div>
       </article>
-      <article class="leistung">
+      <article class="schwerpunkt">
         <h3><span lang="de">Testautomatisierung und CI/CD</span><span lang="en">Test automation and CI/CD</span></h3>
-        <div class="leistung-text">
-          <p><span lang="de">Regressionstests laufen von Hand und kosten jedes Mal Tage. Ich automatisiere sie mit Robot Framework, Playwright und pytest und binde sie in die Pipeline ein, als Pflicht vor jedem Merge.</span><span lang="en">Regression tests are run by hand and take days every time. I automate them with Robot Framework, Playwright and pytest and build them into the pipeline as a must before every merge.</span></p>
-          <p class="ergebnis"><span lang="de">Danach wird jede Änderung automatisch geprüft, Fehler fallen vor der Auslieferung auf.</span><span lang="en">After that, every change is checked automatically, and defects show up before delivery.</span></p>
+        <div class="schwerpunkt-text">
+          <p><span lang="de">Regressionstests automatisiere ich mit Robot Framework, Playwright und pytest und binde sie in die Pipeline ein, als Pflicht vor jedem Merge. So wird jede Änderung automatisch geprüft, und Fehler fallen vor der Auslieferung auf.</span><span lang="en">I automate regression tests with Robot Framework, Playwright and pytest and build them into the pipeline as a must before every merge. That way every change is checked automatically, and defects show up before delivery.</span></p>
           <p class="mehr"><a href="testautomatisierung.html"><span lang="de">Ein Beispiel mit Code</span><span lang="en">An example with code</span></a></p>
         </div>
       </article>
-      <article class="leistung">
+      <article class="schwerpunkt">
         <h3><span lang="de">Agentic AI in Test und Entwicklung</span><span lang="en">Agentic AI in testing and development</span></h3>
-        <div class="leistung-text">
-          <p><span lang="de">Das Team verbringt viel Zeit mit Routinearbeit: Tests schreiben, Pipelines reparieren, Testfälle pflegen. Ich führe KI-Agenten in festen Rollen mit klaren Übergaben ein, als Multi-Agent-Workflow mit Human-in-the-Loop: Was riskant ist oder nach außen geht, gibt ein Mensch frei.</span><span lang="en">The team spends a lot of time on routine work: writing tests, fixing pipelines, maintaining test cases. I introduce AI agents in fixed roles with clear handovers, as a multi-agent workflow with a human in the loop: anything risky or outward-facing is approved by a human.</span></p>
-          <p class="ergebnis"><span lang="de">Danach hat das Team mehr Durchsatz, und die Qualität wird laufend gemessen.</span><span lang="en">After that, the team gets more done, with quality measured continuously.</span></p>
+        <div class="schwerpunkt-text">
+          <p><span lang="de">Ich baue KI-Agenten, die Tests schreiben, Pipelines reparieren und Testfälle pflegen. Sie arbeiten in festen Rollen mit klaren Übergaben, als Multi-Agent-Workflow mit Human-in-the-Loop: Was riskant ist oder nach außen geht, gibt ein Mensch frei.</span><span lang="en">I build AI agents that write tests, fix pipelines and maintain test cases. They work in fixed roles with clear handovers, as a multi-agent workflow with a human in the loop: anything risky or outward-facing is approved by a human.</span></p>
           <p class="mehr"><a href="agentische-entwicklung.html"><span lang="de">Ein Beispiel mit Zahlen</span><span lang="en">An example with figures</span></a></p>
         </div>
       </article>
     </div>
-    <p class="kontakt-zeile"><span lang="de">Passt etwas davon zu Ihrem Vorhaben? Schreiben Sie mir an</span><span lang="en">Does any of this fit your project? Write to me at</span> <a href="mailto:kontakt@fouad-boudouhi.de">kontakt@fouad-boudouhi.de</a></p>
+    <p class="kontakt-zeile"><span lang="de">Fragen dazu? Schreiben Sie mir an</span><span lang="en">Any questions? Write to me at</span> <a href="mailto:kontakt@fouad-boudouhi.de">kontakt@fouad-boudouhi.de</a></p>
    </div>
   </section>
 
@@ -240,12 +237,12 @@
    <div class="wrap">
     <div class="split">
       <div>
-        <p class="rubrik"><span lang="de">Kundenprojekt</span><span lang="en">Client project</span></p>
+        <p class="rubrik"><span lang="de">Kundenprojekt bei <span class="nb">SPIRIT-TESTING</span></span><span lang="en">Client project at <span class="nb">SPIRIT-TESTING</span></span></p>
         <h2 id="h-harness"><span lang="de">Ein Tester, der <span class="nb">KI-Agenten</span> selbst baut.</span><span lang="en">A tester who builds AI agents himself.</span></h2>
       </div>
       <div class="split-text">
-        <p lang="de">Ein Agent Harness ist alles, was um das Sprachmodell herum gebaut ist: die Schleife, in der der Agent arbeitet, seine Werkzeuge, seine Regeln und die Stellen, an denen ein Mensch entscheidet. Diesen Harness habe ich beim Kunden, einer großen Fondsgesellschaft, konzipiert, gebaut und im Team eingeführt. Der Agent prüft Merge Requests, repariert Pipelines, schreibt Tests und legt Testfälle in Xray an.</p>
-        <p lang="en">An agent harness is everything built around the language model: the loop the agent works in, its tools, its rules and the points where a human decides. I designed, built and rolled out this harness in the team at the client, a large asset manager. The agent reviews merge requests, fixes pipelines, writes tests and creates test cases in Xray.</p>
+        <p lang="de">Ein Agent Harness ist alles, was um das Sprachmodell herum gebaut ist: die Schleife, in der der Agent arbeitet, seine Werkzeuge, seine Regeln und die Stellen, an denen ein Mensch entscheidet. Diesen Harness habe ich als Berater von SPIRIT-TESTING bei einer großen Fondsgesellschaft konzipiert, gebaut und im Team eingeführt. Der Agent prüft Merge Requests, repariert Pipelines, schreibt Tests und legt Testfälle in Xray an.</p>
+        <p lang="en">An agent harness is everything built around the language model: the loop the agent works in, its tools, its rules and the points where a human decides. As a consultant at SPIRIT-TESTING, I designed, built and rolled out this harness in the team at a large asset manager. The agent reviews merge requests, fixes pipelines, writes tests and creates test cases in Xray.</p>
       </div>
     </div>
 
@@ -316,7 +313,7 @@
    <div class="wrap">
     <div class="sec-kopf">
       <h2 id="h-projekte"><span lang="de">Projekte</span><span lang="en">Projects</span></h2>
-      <p class="lede"><span lang="de">Beim Kunden, bei SPIRIT-TESTING und in eigenen Projekten.</span><span lang="en">At the client, at SPIRIT-TESTING and in projects of my own.</span></p>
+      <p class="lede"><span lang="de">Aus dem Beruf und aus eigenen Projekten.</span><span lang="en">From my job and from projects of my own.</span></p>
     </div>
 
     <h3 class="gruppe" id="projekte-ki"><span lang="de">KI-Agenten in Test und Entwicklung</span><span lang="en">AI agents in testing and development</span></h3>
@@ -324,7 +321,7 @@
       <article class="eintrag" id="p-agentische-entwicklung">
         <div class="eintrag-kopf">
           <h4><a href="agentische-entwicklung.html"><span lang="de">Agentischer Entwicklungsprozess im Team</span><span lang="en">An agentic development process for the team</span></a></h4>
-          <p class="art"><span lang="de">Bei SPIRIT-TESTING, 2026</span><span lang="en">At SPIRIT-TESTING, 2026</span></p>
+          <p class="art"><span lang="de">Aus einem meiner Projekte</span><span lang="en">From one of my projects</span></p>
         </div>
         <div class="eintrag-text">
           <p><span lang="de">Sechs Stufen vom Ticket bis zur Abnahme, Agenten in getrennten Rollen, Menschen an zwei festen Stellen. Über elf Wochen gemessen liegt der Durchsatz beim Sechsfachen: ×6&nbsp;Pull Requests je Woche.</span><span lang="en">Six stages from ticket to sign-off, agents in separate roles, humans at two fixed points. Measured over eleven weeks, throughput is six times higher: ×6&nbsp;pull requests per week.</span></p>
@@ -407,7 +404,7 @@
       <article class="eintrag" id="p-ki-qa-team">
         <div class="eintrag-kopf">
           <h4><a href="ki-qa-team.html"><span lang="de">KI-QA-Team für Web-Anwendungen</span><span lang="en">An AI QA team for web applications</span></a></h4>
-          <p class="art"><span lang="de">Bei SPIRIT-TESTING, 2026</span><span lang="en">At SPIRIT-TESTING, 2026</span></p>
+          <p class="art"><span lang="de">Aus einem meiner Projekte</span><span lang="en">From one of my projects</span></p>
         </div>
         <div class="eintrag-text">
           <p><span lang="de">Agenten vom Testmanagement bis zur Automatisierung prüfen eine Anwendung von außen im Browser, jede Rolle mit einem eigenen Browser über MCP. Jeder Befund braucht einen Beleg, zu jedem bestätigten Fehler entsteht ein Regressionstest.</span><span lang="en">Agents from test management to automation check an application from the outside in the browser, each role with a browser of its own via MCP. Every finding needs evidence, and every confirmed bug gets a regression test.</span></p>
@@ -417,7 +414,7 @@
       <article class="eintrag" id="p-rag">
         <div class="eintrag-kopf">
           <h4><a href="ki-agent.html"><span lang="de">Wissen aus der Dokumentation (RAG)</span><span lang="en">Knowledge from the documentation (RAG)</span></a></h4>
-          <p class="art"><span lang="de">Kundenprojekt</span><span lang="en">Client project</span></p>
+          <p class="art"><span lang="de">Kundenprojekt bei SPIRIT-TESTING</span><span lang="en">Client project at SPIRIT-TESTING</span></p>
         </div>
         <div class="eintrag-text">
           <p><span lang="de">Beim Kunden holen sich die Agenten ihr Wissen per RAG aus der Dokumentation. Der KI-Agent findet vorhandene Robot-Keywords über alle Testautomatisierungs-Repositories, statt neue zu schreiben. Ein Wissensagent im hauseigenen Chatbot beantwortet Onboarding- und Alltagsfragen.</span><span lang="en">At the client, the agents draw their knowledge from the documentation via RAG. The AI agent finds existing Robot keywords across all test automation repositories instead of writing new ones. A knowledge agent in the in-house chatbot answers onboarding and everyday questions.</span></p>
@@ -432,7 +429,7 @@
         <div class="bild"><img src="assets/thumbs/uft-migration.webp" alt="Schaubild: ein UFT-Test, der Parser und der übersetzte Playwright-Test" width="720" height="480" loading="lazy"></div>
         <div class="projekt-text">
           <h4><a href="uft-migration.html"><span lang="de">UFT-Tests nach Playwright übersetzen</span><span lang="en">Translating UFT tests to Playwright</span></a></h4>
-          <p class="art"><span lang="de">Bei SPIRIT-TESTING, Prototyp von Oktober 2026</span><span lang="en">At SPIRIT-TESTING, prototype from October 2026</span></p>
+          <p class="art"><span lang="de">Prototyp von Oktober 2026</span><span lang="en">Prototype from October 2026</span></p>
           <p lang="de">Viele UFT-Tests sind in VBScript geschrieben, und das nimmt Microsoft schrittweise aus Windows. Ein Parser übersetzt sie nach festen Regeln und sagt zu jeder Anweisung, was aus ihr wurde. Im Beispiel blieb von 150 Anweisungen keine offen, und alle acht übersetzten Tests liefen fehlerfrei.</p>
           <p lang="en">Many UFT tests are written in VBScript, which Microsoft is removing from Windows step by step. A parser translates them by fixed rules and reports what became of every statement. In the example, none of 150 statements was left open, and all eight translated tests ran without errors.</p>
           <p class="werkzeug-zeile">UFT One, Playwright, Robot Framework</p>
@@ -652,8 +649,8 @@
     <h2 id="h-kontakt"><span lang="de">Schreiben Sie mir.</span><span lang="en">Get in touch.</span></h2>
     <div class="kontakt-text">
       <p class="lede">
-        <span lang="de">Ein paar Sätze zu Ihrem Vorhaben reichen. Zum Einstieg sehe ich mir an, wie heute getestet wird, und schlage vor, was sich zuerst lohnt.</span>
-        <span lang="en">A few lines about your project are enough. To start, I look at how testing is done today and suggest what is worth doing first.</span>
+        <span lang="de">Fragen zu einem der Projekte oder Lust auf einen Austausch über Softwaretest und KI-Agenten? Ich freue mich über Ihre Nachricht.</span>
+        <span lang="en">Questions about one of the projects, or would you like to talk about software testing and AI agents? I look forward to hearing from you.</span>
       </p>
       <p class="btns"><a class="btn btn-gelb" href="mailto:kontakt@fouad-boudouhi.de">kontakt@fouad-boudouhi.de</a></p>
       <p class="kontakt-weiter"><span lang="de">Oder über</span><span lang="en">Or via</span> <a href="https://www.linkedin.com/in/fouadboudouhi" rel="me">LinkedIn</a>. <span lang="de">Code liegt auf</span><span lang="en">Code is on</span> <a href="https://github.com/fouadboudouhi" rel="me">GitHub</a>. <span lang="de">Referenzen auf Anfrage.</span><span lang="en">References on request.</span></p>
