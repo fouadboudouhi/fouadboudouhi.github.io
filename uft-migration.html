@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="Fouad Boudouhi">
 <meta property="og:locale" content="de_DE">
 <meta property="og:title" content="UFT-Tests nach Playwright übersetzen — Fouad Boudouhi">
-<meta property="og:description" content="VBScript läuft aus. Ein Parser übersetzt UFT-One-Tests nach Playwright, mit einem Bericht zu jeder Anweisung.">
+<meta property="og:description" content="Ein Parser übersetzt UFT-One-Tests aus VBScript nach festen Regeln nach Playwright, mit einem Bericht zu jeder Anweisung.">
 <meta property="og:image" content="https://fouad-boudouhi.de/assets/og/uft-migration.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -50,7 +50,7 @@
         "de",
         "en"
       ],
-      "dateModified": "2026-12-15",
+      "dateModified": "2026-12-17",
       "isPartOf": {
         "@type": "WebSite",
         "@id": "https://fouad-boudouhi.de/#website",
@@ -184,8 +184,8 @@
   
 
   <h2 class="abschnitt"><span lang="de">Der Anlass</span><span lang="en">The reason</span></h2>
-  <div class="prose" lang="de"><p>UFT One ist ein verbreitetes Werkzeug für automatisierte Oberflächentests. Die Skripte sind in VBScript geschrieben, und Microsoft schaltet VBScript in Windows schrittweise ab. Wer viele solcher Tests hat, muss sie früher oder später übertragen. Von Hand dauert das lange, und vorher weiß niemand genau, wie viel sich überhaupt übernehmen lässt.</p></div>
-  <div class="prose" lang="en"><p>UFT One is a widely used tool for automated UI tests. Its scripts are written in VBScript, and Microsoft is phasing VBScript out of Windows. Anyone with many such tests will have to move them sooner or later. By hand that takes a long time, and nobody knows in advance how much can be carried over.</p></div>
+  <div class="prose" lang="de"><p>UFT One, heute OpenText Functional Testing, ist ein verbreitetes Werkzeug für automatisierte Oberflächentests. Die Skripte sind meist in VBScript geschrieben, und das nimmt Microsoft <a href="https://techcommunity.microsoft.com/blog/windows-itpro-blog/vbscript-deprecation-frequently-asked-questions/4581478" rel="noopener">schrittweise aus Windows</a>. In der Version, die für 2027 geplant ist, soll VBScript ausgeschaltet sein, man kann es dort aber wieder einschalten. Aus späteren Versionen soll es ganz verschwinden, ein Datum dafür nennt Microsoft nicht. Frühere Versionen behalten es bis zum Ende ihres Supports. Am sichersten sei es trotzdem, schreibt Microsoft, sich bis zur Version von 2027 von VBScript zu lösen.</p><p>Neue Tests lassen sich in UFT <a href="https://admhelp.microfocus.com/uft/en/26.1-26.3/UFT_Help/Content/Landing_Pages/Whats_New_Landing_Page.htm" rel="noopener">offiziell seit Version 26.3 auch in Python</a> schreiben. Wer neu plant oder das Werkzeug wechseln will, möchte aber wissen, wie viel von den alten Tests übrig bleibt. Von Hand dauert das Übertragen lange, und vorher weiß niemand genau, was sich überhaupt übernehmen lässt.</p></div>
+  <div class="prose" lang="en"><p>UFT One, now called OpenText Functional Testing, is a widely used tool for automated UI tests. Most of its scripts are written in VBScript, which Microsoft is <a href="https://techcommunity.microsoft.com/blog/windows-itpro-blog/vbscript-deprecation-frequently-asked-questions/4581478" rel="noopener">removing from Windows step by step</a>. In the version planned for 2027, VBScript is to be switched off by default, though it can be switched back on. Later versions are to drop it completely, though Microsoft gives no date for that. Earlier versions keep it until their support ends. Even so, Microsoft says the safest course is to move off VBScript by the 2027 version.</p><p>Since version 26.3, UFT <a href="https://admhelp.microfocus.com/uft/en/26.1-26.3/UFT_Help/Content/Landing_Pages/Whats_New_Landing_Page.htm" rel="noopener">officially supports Python</a> for new tests. Anyone planning anew or changing tools will still want to know how much of the old tests will survive. Moving them by hand takes a long time, and nobody knows in advance what can be carried over.</p></div>
 
   <h2 class="abschnitt"><span lang="de">Wie der Parser arbeitet</span><span lang="en">How the parser works</span></h2>
   <figure class="ablauf">
