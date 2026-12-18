@@ -19,7 +19,7 @@ Die Webseite ist zweisprachig, Deutsch und Englisch stehen in derselben Datei. K
 - [Testautomatisierung für eine Übungsanwendung](https://fouad-boudouhi.de/testautomatisierung.html): Eigenes Projekt, 12/2025 bis 02/2026. Docker-Stack, 35 UI-Testfälle in Robot Framework, API-Tests mit pytest, 4 Lastszenarien in k6, 174 Pipeline-Läufe; die Suite fand einen Fehler in der Anwendung selbst. Code: https://github.com/fouadboudouhi/test-automation-practice-toolshop
 - [Lerntool für Robot Framework](https://fouad-boudouhi.de/rf-lerntool/): Eigenes Projekt, 2026. Interaktiver Kurs mit 27 Lektionen auf Deutsch, Robot Framework läuft direkt im Browser. Code: https://github.com/fouadboudouhi/rf-lerntool
 - [Investment-Plattform für Immobilien](https://fouad-boudouhi.de/investment-plattform.html): Privater Auftraggeber, Oktober 2026. Webanwendung von der Deal-Pipeline bis zum Portfolio, mit Agenten gebaut und mit Playwright auf Desktop und Handy getestet. Nicht öffentlich.
-- [Volumora](https://fouad-boudouhi.de/volumora.html): Eigenes Projekt seit 09/2026. Installierbare Trainings-App mit KI-Assistent, 72 Playwright-Tests und 54 Unit-Tests, jeder Pull Request erst nach grüner Pipeline. Demo: https://fouad-boudouhi.de/volumora/demo.html
+- [Volumora](https://fouad-boudouhi.de/volumora.html): Eigenes Projekt seit 09/2026. Installierbare Trainings-App mit KI-Assistent, 84 Playwright-Tests und 102 Unit-Tests, jeder Pull Request erst nach grüner Pipeline. Demo: https://fouad-boudouhi.de/volumora/demo.html
 - [Porsche 911 Targa auf Elektroantrieb](https://fouad-boudouhi.de/porsche.html): Aus der Studienzeit, 2017 bis 2019. Ein 911 Targa von 1981, auf Elektroantrieb umgebaut.
 
 ## Werdegang
