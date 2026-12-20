@@ -13,8 +13,10 @@ investment-plattform.html
 volumora.html               die acht Projektseiten
 testautomatisierung.html
 porsche.html
+blog.html, blog/            Blog: Übersicht und Beiträge, assets/blog/ mit Bildern und Animationen
+feed.xml                    RSS-Feed des Blogs
 sitemap.xml                 Liste der Seiten für Suchmaschinen
-llms.txt                    Kurzfassung für KI-Suchmaschinen (Schwerpunkte, Projekte, Werdegang)
+llms.txt                    Kurzfassung für KI-Suchmaschinen (Schwerpunkte, Projekte, Blog, Werdegang)
 457c8d0bd96144ef4e2609105e1d3880.txt  Schlüssel für IndexNow (meldet geänderte Seiten an Bing)
 favicon.ico, assets/icons/  Seitensymbol als Datei, damit es auch in Suchergebnissen erscheint
 datenschutz.html, 404.html
@@ -71,7 +73,7 @@ Hover-Zustände.
 ## Aufbau
 
 ```
-Kopf · Schwerpunkte · Agenten-Harness · Projekte · Werdegang · Kontakt
+Kopf · Schwerpunkte · Agenten-Harness · Projekte · Werdegang · Aus dem Blog · Kontakt
 Projektseiten: agentische-entwicklung.html (Ablauf + Messung), ki-agent.html,
 ki-qa-team.html, uft-migration.html, investment-plattform.html,
 volumora.html, testautomatisierung.html, porsche.html

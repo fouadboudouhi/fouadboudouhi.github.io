@@ -22,6 +22,10 @@ Die Webseite ist zweisprachig, Deutsch und Englisch stehen in derselben Datei. K
 - [Volumora](https://fouad-boudouhi.de/volumora.html): Eigenes Projekt seit 09/2026. Installierbare Trainings-App mit KI-Assistent, 84 Playwright-Tests und 102 Unit-Tests, jeder Pull Request erst nach grüner Pipeline. Demo: https://fouad-boudouhi.de/volumora/demo.html
 - [Porsche 911 Targa auf Elektroantrieb](https://fouad-boudouhi.de/porsche.html): Aus der Studienzeit, 2017 bis 2019. Ein 911 Targa von 1981, auf Elektroantrieb umgebaut.
 
+## Blog
+
+- [Das Modell konnte ich mir nicht aussuchen](https://fouad-boudouhi.de/blog/modell-ist-nur-ein-teil.html): 2026-12-20. Warum bei meinem KI-Agenten für die Testautomatisierung Schleife, Rahmen, Freigaben, Skills und Prüfskripte zählen und nicht nur das Modell.
+
 ## Werdegang
 
 - Seit 07/2026: Berater für Softwaretesting und agentische Entwicklung, SPIRIT-TESTING Software & Services GmbH (Teil der testSolutions GmbH).
