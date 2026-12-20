@@ -24,7 +24,7 @@ Die Webseite ist zweisprachig, Deutsch und Englisch stehen in derselben Datei. K
 
 ## Blog
 
-- [Das Modell konnte ich mir nicht aussuchen](https://fouad-boudouhi.de/blog/modell-ist-nur-ein-teil.html): 2026-12-20. Warum bei meinem KI-Agenten für die Testautomatisierung Schleife, Rahmen, Freigaben, Skills und Prüfskripte zählen und nicht nur das Modell.
+- [Das Modell ist nur ein Teil](https://fouad-boudouhi.de/blog/modell-ist-nur-ein-teil.html): 2026-12-20. Was einen KI-Agenten in der Testautomatisierung verlässlich macht: Schleife, Rahmen, Freigaben, Skills und Prüfskripte, nicht nur die Wahl des Modells.
 
 ## Werdegang
 

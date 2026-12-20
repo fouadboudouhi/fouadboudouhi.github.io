@@ -8,11 +8,11 @@
     <language>de</language>
     <lastBuildDate>Sun, 20 Dec 2026 08:00:00 +0100</lastBuildDate>
     <item>
-      <title>Das Modell konnte ich mir nicht aussuchen</title>
+      <title>Das Modell ist nur ein Teil</title>
       <link>https://fouad-boudouhi.de/blog/modell-ist-nur-ein-teil.html</link>
       <guid isPermaLink="true">https://fouad-boudouhi.de/blog/modell-ist-nur-ein-teil.html</guid>
       <pubDate>Sun, 20 Dec 2026 08:00:00 +0100</pubDate>
-      <description>Mein KI-Agent für die Testautomatisierung nutzt das Sprachmodell, das der Kunde freigegeben hat. Gebaut habe ich das Drumherum: den Harness aus Schleife, Rahmen, Regeln, Skills und Prüfung.</description>
+      <description>Bei KI-Agenten geht es oft zuerst um das Modell. Ob ein Agent in der Testautomatisierung brauchbar ist, hängt aber vor allem am Harness: an Schleife, Rahmen, Regeln, Skills und Prüfung.</description>
       <category>KI-Agenten</category>
     </item>
   </channel>
